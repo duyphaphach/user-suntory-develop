@@ -1232,6 +1232,27 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@darkroom.engineering/hamo@npm:^0.6.35":
+  version: 0.6.46
+  resolution: "@darkroom.engineering/hamo@npm:0.6.46"
+  dependencies:
+    "@darkroom.engineering/tempus": "npm:^0.0.46"
+    just-debounce-it: "npm:^3.2.0"
+    nanoevents: "npm:^9.0.0"
+  peerDependencies:
+    react: ">=17.0.0"
+    react-dom: ">=17.0.0"
+  checksum: 10c0/663f2f82c30be120c4ea296727c275c05b17482ba5927d5dc27e5eafc79c8061a882311b4381a9030b62e3cc7b83e4a5ed79332eafe404b6916f7f9a16f9358d
+  languageName: node
+  linkType: hard
+
+"@darkroom.engineering/tempus@npm:^0.0.46":
+  version: 0.0.46
+  resolution: "@darkroom.engineering/tempus@npm:0.0.46"
+  checksum: 10c0/20c48ff5b6a1a0dc1b9af253de3b06ac7d66c6ffefa86a0b2efe06f2a9a96135fd1e7b7ac72e8d347489564521e8ac7aa12e13cb60a1ffd0908cca78b764c584
+  languageName: node
+  linkType: hard
+
 "@datadog/browser-core@npm:4.42.2":
   version: 4.42.2
   resolution: "@datadog/browser-core@npm:4.42.2"
@@ -2657,6 +2678,16 @@ __metadata:
   peerDependencies:
     graphql: ^0.8.0 || ^0.9.0 || ^0.10.0 || ^0.11.0 || ^0.12.0 || ^0.13.0 || ^14.0.0 || ^15.0.0 || ^16.0.0 || ^17.0.0
   checksum: 10c0/94e9d75c1f178bbae8d874f5a9361708a3350c8def7eaeb6920f2c820e82403b7d4f55b3735856d68e145e86c85cbfe2adc444fdc25519cd51f108697e99346c
+  languageName: node
+  linkType: hard
+
+"@gsap/react@npm:2.1.1":
+  version: 2.1.1
+  resolution: "@gsap/react@npm:2.1.1"
+  dependencies:
+    gsap: "npm:^3.12.5"
+    react: "npm:>=16"
+  checksum: 10c0/11d1303e41d26a188efbf69bdef229654b52adf796ac53cd41742747b4094778eb37e4347e68baaff18946ac9b7419510575684f76ab7780087e68e3ccb6125c
   languageName: node
   linkType: hard
 
@@ -4992,13 +5023,6 @@ __metadata:
   version: 1.0.1
   resolution: "@stablelib/wipe@npm:1.0.1"
   checksum: 10c0/c5a54f769c286a5b3ecff979471dfccd4311f2e84a959908e8c0e3aa4eed1364bd9707f7b69d1384b757e62cc295c221fa27286c7f782410eb8a690f30cfd796
-  languageName: node
-  linkType: hard
-
-"@studio-freight/lenis@npm:^1.0.42":
-  version: 1.0.42
-  resolution: "@studio-freight/lenis@npm:1.0.42"
-  checksum: 10c0/edaaa6692a2e365ef6a0ed5b0a6d5f0bf32370fd4f53cd6aeff4cb42e92496127453dc348d4e1e5206425990c15d07c188fdf86f454995e342194c41f2ca270a
   languageName: node
   linkType: hard
 
@@ -8273,7 +8297,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"clsx@npm:2.1.1":
+"clsx@npm:2.1.1, clsx@npm:^2.1.0":
   version: 2.1.1
   resolution: "clsx@npm:2.1.1"
   checksum: 10c0/c4c8eb865f8c82baab07e71bfa8897c73454881c4f99d6bc81585aecd7c441746c1399d08363dc096c550cceaf97bd4ce1e8854e1771e9998d9f94c4fe075839
@@ -11424,10 +11448,17 @@ __metadata:
   languageName: node
   linkType: hard
 
-"gsap@npm:*, gsap@npm:^3.12.7":
+"gsap@npm:*, gsap@npm:^3.12.5":
   version: 3.12.7
   resolution: "gsap@npm:3.12.7"
   checksum: 10c0/48691602da4c0aaa61a8fe7426e5e2f873e9edb4b7e732b90928c815a47dd1e94d05174bd6f04e73a11184cb0df8c0d2b98d58cd1cbd2df01e33769f6aa8ff11
+  languageName: node
+  linkType: hard
+
+"gsap@npm:3.12.5":
+  version: 3.12.5
+  resolution: "gsap@npm:3.12.5"
+  checksum: 10c0/cb38e89bd577fc18c9cf77e4aeb83617603b1e0fa768fe8ca1acd836fd852936722e186a88c9cf6ece42e53407edd45324be2bfe35a41f424c5f2c2b33fd1a98
   languageName: node
   linkType: hard
 
@@ -13219,6 +13250,13 @@ __metadata:
   languageName: node
   linkType: hard
 
+"just-debounce-it@npm:^3.2.0":
+  version: 3.2.0
+  resolution: "just-debounce-it@npm:3.2.0"
+  checksum: 10c0/69e5af960634d6e22f4d9bb9d7d06740bd437e11cfe6c18ee6e2eebbf6c29e5ce3a92bdb3dfbc8680d4e7f0203f5a3bc5e7dee288f249cbe394cff6e991ab692
+  languageName: node
+  linkType: hard
+
 "jwt-decode@npm:4.0.0":
   version: 4.0.0
   resolution: "jwt-decode@npm:4.0.0"
@@ -13300,21 +13338,17 @@ __metadata:
   languageName: node
   linkType: hard
 
-"lenis@npm:^1.2.3":
-  version: 1.2.3
-  resolution: "lenis@npm:1.2.3"
+"lenis@npm:1.0.44":
+  version: 1.0.44
+  resolution: "lenis@npm:1.0.44"
+  dependencies:
+    "@darkroom.engineering/hamo": "npm:^0.6.35"
+    clsx: "npm:^2.1.0"
+    zustand: "npm:^4.5.2"
   peerDependencies:
-    "@nuxt/kit": ">=3.0.0"
     react: ">=17.0.0"
-    vue: ">=3.0.0"
-  peerDependenciesMeta:
-    "@nuxt/kit":
-      optional: true
-    react:
-      optional: true
-    vue:
-      optional: true
-  checksum: 10c0/267d73e426b69411ad19b150fcc72a8c61f9617fd49910201e093860a978597cd6a04f574e93e1ccddcd7558b744e759fe4653f0591485fdb869d8400c90eea9
+    react-dom: ">=17.0.0"
+  checksum: 10c0/89142ddf20ee63517bcc0f2eb52e72a7b55add9d05f9a6b8a9b415bac0ba5d9a63c47b185775f418b1bd85cd1ca31549da14db9ab2a1d2b9df4f987f7ef31379
   languageName: node
   linkType: hard
 
@@ -14391,6 +14425,13 @@ __metadata:
   languageName: node
   linkType: hard
 
+"nanoevents@npm:^9.0.0":
+  version: 9.1.0
+  resolution: "nanoevents@npm:9.1.0"
+  checksum: 10c0/5fb48e6fc1d3102daddaeffd6eada907c25b1c8554dcc648e9cb0a72979a1ab3ee56ffa2d2b3e566a8e561a9e2992a3783493c61cfaaa096b2986d56dbbc1ca5
+  languageName: node
+  linkType: hard
+
 "nanoid@npm:5.0.9":
   version: 5.0.9
   resolution: "nanoid@npm:5.0.9"
@@ -14600,9 +14641,9 @@ __metadata:
     "@ethersproject/providers": "npm:^5.4.2"
     "@ethersproject/units": "npm:^5.4.0"
     "@google/model-viewer": "npm:^1.7.2"
+    "@gsap/react": "npm:2.1.1"
     "@metamask/onboarding": "npm:^1.0.0"
     "@reduxjs/toolkit": "npm:^1.5.1"
-    "@studio-freight/lenis": "npm:^1.0.42"
     "@swiper/core": "npm:0.0.21"
     "@types/cookie": "npm:^0.4.1"
     "@types/crypto-js": "npm:^4.1.1"
@@ -14647,11 +14688,11 @@ __metadata:
     ethers: "npm:5.0.18"
     file-loader: "npm:^6.2.0"
     formik: "npm:^2.2.6"
-    gsap: "npm:^3.12.7"
+    gsap: "npm:3.12.5"
     i18next: "npm:^20.2.1"
     i18next-browser-languagedetector: "npm:^6.1.0"
     isomorphic-dompurify: "npm:^0.18.0"
-    lenis: "npm:^1.2.3"
+    lenis: "npm:1.0.44"
     lodash: "npm:^4.17.21"
     next: "npm:12.2.5"
     next-compose-plugins: "npm:^2.2.1"
@@ -17223,6 +17264,13 @@ __metadata:
     loose-envify: "npm:^1.1.0"
     object-assign: "npm:^4.1.1"
   checksum: 10c0/07ae8959acf1596f0550685102fd6097d461a54a4fd46a50f88a0cd7daaa97fdd6415de1dcb4bfe0da6aa43221a6746ce380410fa848acc60f8ac41f6649c148
+  languageName: node
+  linkType: hard
+
+"react@npm:>=16":
+  version: 19.1.0
+  resolution: "react@npm:19.1.0"
+  checksum: 10c0/530fb9a62237d54137a13d2cfb67a7db6a2156faed43eecc423f4713d9b20c6f2728b026b45e28fcd72e8eadb9e9ed4b089e99f5e295d2f0ad3134251bdd3698
   languageName: node
   linkType: hard
 
@@ -19940,6 +19988,15 @@ __metadata:
   languageName: node
   linkType: hard
 
+"use-sync-external-store@npm:^1.2.2":
+  version: 1.5.0
+  resolution: "use-sync-external-store@npm:1.5.0"
+  peerDependencies:
+    react: ^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0
+  checksum: 10c0/1b8663515c0be34fa653feb724fdcce3984037c78dd4a18f68b2c8be55cc1a1084c578d5b75f158d41b5ddffc2bf5600766d1af3c19c8e329bb20af2ec6f52f4
+  languageName: node
+  linkType: hard
+
 "utf-8-validate@npm:^5.0.2":
   version: 5.0.10
   resolution: "utf-8-validate@npm:5.0.10"
@@ -21152,5 +21209,25 @@ __metadata:
     react:
       optional: true
   checksum: 10c0/1e6c1e6c27025dd48e4463012056dca158a7cee979b7a4b41522dc44075bc92b241fa516c66daae6de8d5da456f7a9ca4408b3716de2fab95c3762b0d908c8ff
+  languageName: node
+  linkType: hard
+
+"zustand@npm:^4.5.2":
+  version: 4.5.6
+  resolution: "zustand@npm:4.5.6"
+  dependencies:
+    use-sync-external-store: "npm:^1.2.2"
+  peerDependencies:
+    "@types/react": ">=16.8"
+    immer: ">=9.0.6"
+    react: ">=16.8"
+  peerDependenciesMeta:
+    "@types/react":
+      optional: true
+    immer:
+      optional: true
+    react:
+      optional: true
+  checksum: 10c0/5b39aff2ef57e5a8ada647261ec1115697d397be311c51461d9ea81b5b63c6d2c498b960477ad2db72dc21db6aa229a92bdf644f6a8ecf7b1d71df5b4a5e95d3
   languageName: node
   linkType: hard

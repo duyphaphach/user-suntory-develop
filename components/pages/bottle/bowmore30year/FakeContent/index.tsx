@@ -3,7 +3,7 @@ export default function FakeContent() {
   return (
     <section>
       <div className="container">
-        {new Array(50).fill(0).map((_, index) => (
+        {new Array(20).fill(0).map((_, index) => (
           <div key={index} className="fake-item">
             Lorem ipsum dolor sit amet, consectetur adipisicing elit. Accusamus amet corporis cum debitis
             distinctio dolores dolorum eligendi modi nihil obcaecati officiis qui quis ratione reiciendis repellat

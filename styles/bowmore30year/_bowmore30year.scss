@@ -1,0 +1,164 @@
+@font-face {
+  font-family: 'Noe Text';
+  src: url('../../public/fonts/Noe/NoeText-Regular.woff2') format('woff2'),
+  url('../../public/fonts/Noe/NoeText-Regular.woff') format('woff'),
+  url('../../public/fonts/Noe/NoeText-Regular.ttf') format('truetype');
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Noe Display';
+  src: url('../../public/fonts/Noe/NoeDisplay-RegularItalic.woff2') format('woff2'),
+  url('../../public/fonts/Noe/NoeDisplay-RegularItalic.woff') format('woff'),
+  url('../../public/fonts/Noe/NoeDisplay-RegularItalic.ttf') format('truetype');
+  font-weight: normal;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Noe Display';
+  src: url('../../public/fonts/Noe/NoeDisplay-Bold.woff2') format('woff2'),
+  url('../../public/fonts/Noe/NoeDisplay-Bold.woff') format('woff'),
+  url('../../public/fonts/Noe/NoeDisplay-Bold.ttf') format('truetype');
+  font-weight: bold;
+  font-style: normal;
+  font-display: swap;
+}
+
+.font-noe-thin {
+  font-family: 'Noe Text', sans-serif;
+  font-weight: 300;
+}
+
+.font-noe-reg {
+  font-family: 'Noe Display', sans-serif;
+  font-weight: normal;
+}
+
+.font-noe-bold {
+  font-family: 'Noe Display', sans-serif;
+  font-weight: bold;
+}
+
+.font-poppins-reg {
+  font-family: 'Poppins', sans-serif;
+  font-weight: normal;
+}
+
+@mixin heading($size) {
+  font-size: $size * 10px;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+}
+
+@mixin text($size) {
+  font-size: $size * 10px;
+  line-height: 1.5;
+}
+
+.grid-cols-max {
+  display: grid;
+  grid-template-columns: minmax(0, max-content);
+  grid-auto-flow: column;
+  grid-auto-columns: minmax(0, max-content);
+}
+
+.grid-rows-max {
+  display: grid;
+  grid-template-rows: minmax(0, max-content);
+  grid-auto-flow: row;
+  grid-auto-rows: minmax(0, max-content);
+}
+
+$c-primary: #ca8e2f;
+$c-dim-10: #101010;
+$c-dim-8: #232323;
+$c-dim-5: #424242;
+
+.home-page-lagrange {
+  &.bottle-new {
+    position: relative;
+    z-index: 0;
+
+    .section {
+      .title {
+        @extend .font-noe-bold;
+
+        text-transform: uppercase;
+        color: $c-primary;
+      }
+
+      .description {
+        @extend .font-poppins-reg;
+
+        color: $c-dim-5;
+      }
+
+
+      .main-btn {
+        @extend .font-noe-bold;
+        @include heading(2.4);
+
+        line-height: 1;
+        outline: none;
+        border: none;
+        color: $c-primary;
+        background-color: $c-dim-10;
+        padding: 1.3rem 2.4rem;
+        text-transform: uppercase;
+        transition: all 0.3s ease-in-out;
+
+        &:hover {
+          background-color: $c-dim-8;
+          color: $c-primary;
+        }
+      }
+    }
+
+
+    #section_bottle {
+      position: fixed;
+      width: 100lvw;
+      height: 100lvh;
+      z-index: -1;
+      opacity: 0.2;
+    }
+
+    #section_hero {
+      .container {
+        @extend .grid-rows-max;
+
+        padding-top: 10lvh;
+        min-height: 100lvh;
+        justify-items: center;
+      }
+
+      .title {
+        @include heading(9.4);
+
+        text-align: center;
+        color: $c-primary;
+      }
+    }
+
+    section.promotion {
+      .container {
+        @extend .grid-rows-max;
+
+        min-height: 100lvh;
+        justify-items: center;
+        align-content: center;
+      }
+    }
+
+    #section_promotion_1 {
+
+    }
+
+    #section_promotion_2 {
+    }
+  }
+}

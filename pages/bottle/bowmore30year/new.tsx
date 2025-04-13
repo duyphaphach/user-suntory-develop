@@ -1,43 +1,35 @@
 /* eslint-disable react/no-unescaped-entities */
 import { WEB_URL } from '@common//constant/url';
 import FakeContent from '@components//pages/bottle/bowmore30year/FakeContent';
+import SectionAnimatedBottle from '@components//pages/bottle/bowmore30year/SectionAnimatedBottle';
 import SectionHero from '@components//pages/bottle/bowmore30year/SectionHero';
 import SectionPromotion1 from '@components//pages/bottle/bowmore30year/SectionPromotion1';
 import SectionPromotion2 from '@components//pages/bottle/bowmore30year/SectionPromotion2';
 import { useAppSelector } from 'common/customHook/store';
 import Layout from 'components/Layout';
-import { ScrollTrigger } from 'gsap/dist/ScrollTrigger';
 import withServerSideProps from 'hoc/serverSideProps';
-import { ReactLenis, useLenis } from 'lenis/react';
 import { GetServerSideProps } from 'next';
 import { withTranslation } from 'next-i18next';
-import { useRouter } from 'next/router';
-import React, { useEffect } from 'react';
+import dynamic from 'next/dynamic';
+import React, { ComponentType } from 'react';
 import { selectStoreInfo } from 'redux/preference/selector';
 
+const ReactLenis: ComponentType<
+  any & {
+    root?: boolean;
+  }
+> = dynamic(() => import('lenis/react').then((mod) => mod.ReactLenis), {
+  ssr: false,
+});
+
 function Bottle() {
-  const router = useRouter();
   const storeInfo = useAppSelector(selectStoreInfo);
-
-  const lenis = useLenis(ScrollTrigger.update);
-
-  useEffect(() => {
-    if (lenis) {
-      lenis.stop();
-      lenis.start();
-    }
-  }, [lenis]);
-
-  useEffect(() => {
-    if (lenis) {
-      lenis.start();
-    }
-  }, [router?.pathname]);
 
   return (
     <ReactLenis root>
       <Layout {...storeInfo} canonicalPath={WEB_URL.BOTTLE}>
-        <div className="home-page-lagrange bottle">
+        <div className="home-page-lagrange bottle-new">
+          <SectionAnimatedBottle />
           <SectionHero />
           <SectionPromotion1 />
           <SectionPromotion2 />

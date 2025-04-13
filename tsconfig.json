@@ -1,14 +1,27 @@
 {
   "compilerOptions": {
+    "jsx": "preserve",
     "baseUrl": ".",
     "paths": {
-      "@common/*": ["common*"],
-      "@components/*": ["components*"],
-      "@public/*": ["public"],
-      "react": [ "./node_modules/@types/react" ]
+      "@common/*": [
+        "common*"
+      ],
+      "@components/*": [
+        "components*"
+      ],
+      "@public/*": [
+        "public"
+      ],
+      "react": [
+        "./node_modules/@types/react"
+      ]
     },
     "target": "es5",
-    "lib": ["dom", "dom.iterable", "esnext"],
+    "lib": [
+      "dom",
+      "dom.iterable",
+      "esnext"
+    ],
     "allowJs": true,
     "skipLibCheck": true,
     "strict": true,
@@ -19,7 +32,6 @@
     "moduleResolution": "node",
     "resolveJsonModule": true,
     "isolatedModules": true,
-    "jsx": "preserve",
     "checkJs": true,
     "incremental": true
   },
@@ -32,5 +44,7 @@
     "**/*.jsx",
     "next-i18next.config.js"
   ],
-  "exclude": ["node_modules"]
+  "exclude": [
+    "node_modules"
+  ]
 }

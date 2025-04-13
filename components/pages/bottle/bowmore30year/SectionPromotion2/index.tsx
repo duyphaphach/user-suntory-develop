@@ -1,8 +1,6 @@
-import Button from '@components//Base/Button';
-
 export default function SectionPromotion2() {
   return (
-    <section>
+    <section className="section promotion" id="section_promotion_1">
       <div className="container">
         <div className="title">Expressive and Elusive</div>
         <div className="description">
@@ -11,7 +9,7 @@ export default function SectionPromotion2() {
           detailed markings on driftwood and the refined polish of sea glass, reflecting its eternal connection with
           Islay.
         </div>
-        <Button>Step into Legacy</Button>
+        <button>Step into Legacy</button>
       </div>
     </section>
   );
