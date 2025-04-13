@@ -4,7 +4,9 @@ import React, { useRef, useEffect } from 'react';
 
 gsap.registerPlugin(ScrollTrigger);
 
-const FadeIn = ({ children }) => {
+const FadeIn = ({ children }: {
+  children: JSX.Element
+}) => {
   const childRef = useRef(null);
 
   useEffect(() => {

@@ -4,14 +4,16 @@ import React, { useRef, useEffect } from 'react';
 
 gsap.registerPlugin(ScrollTrigger);
 
-const FadeUpOut = ({ children }) => {
+const FadeUpOut = ({ children }: {
+  children: JSX.Element
+}) => {
   const childRef = useRef(null);
 
   useEffect(() => {
     const element = childRef.current;
 
     if (!element) return;
-    
+
     const offset = window.innerHeight * 0.1;
 
     const tl = gsap.timeline({
