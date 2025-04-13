@@ -1,0 +1,110 @@
+.theme-game .nft {
+  margin: 44px 0;
+
+  &__title {
+    .social-group {
+      &__views-group {
+        border-radius: 0;
+      }
+    }
+    margin-bottom: 17px;
+    .h6 {
+      font-size: 26px;
+    }
+  }
+
+  &__information {
+    .column {
+      &-right {
+        .button-share {
+          border-radius: 0;
+        }
+
+        &__action {
+          margin-top: 20px;
+          .ant-btn {
+            line-height: 16px;
+          }
+        }
+      }
+    }
+
+    .list-tag {
+      margin-bottom: 12px;
+
+      .ant-tag {
+        border: 1px solid var(--color_text_support);
+        border-radius: 3px;
+        line-height: 15px;
+        font-size: 16px;
+        background: transparent;
+      }
+    }
+
+    .edition,
+    .stock {
+      line-height: 24px;
+    }
+
+    &__edition-container {
+      margin-bottom: 16px;
+    }
+
+    .ant-typography.price {
+      color: var(--color_white);
+      line-height: 32px;
+    }
+
+    .total-price {
+      background: $color_bg_green;
+      border-radius: 5px;
+      padding: 2px 8px;
+      color: var(--color_primary);
+      line-height: 24px;
+
+      &::before,
+      &::after {
+        display: none;
+      }
+    }
+  }
+
+  &__unlockable {
+    height: 22px;
+    width: fit-content;
+    margin: 0 8px 8px 0;
+
+    .ant-space {
+      border-radius: 3px;
+      padding-left: 10px;
+      padding-right: 10px;
+    }
+  }
+
+  &__collection {
+    margin-bottom: 22px;
+    &__title {
+      font-size: 16px;
+      line-height: 16px;
+      color: var(--color_text_support);
+    }
+    &__name {
+      line-height: 16px;
+    }
+  }
+
+  .collapse-list {
+    border-radius: 0;
+  }
+
+  @media (max-width: $breakpoint_mobile_max) {
+    margin: 20px 0 32px;
+
+    &__title {
+      .h6 {
+        font-size: 22px;
+        line-height: 28px;
+      }
+    }
+  }
+}

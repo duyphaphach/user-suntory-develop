@@ -1,0 +1,186 @@
+.resell-modal,
+.transfer-modal {
+  .ant-modal-body {
+    padding: 40px 64px 30px;
+    text-align: center;
+  }
+
+  .title {
+    text-align: center;
+  }
+
+  &__content {
+    color: var(--color_text_support);
+    font-size: 18px;
+    line-height: 26px;
+    margin-bottom: 30px;
+  }
+
+  &__img-sign {
+    position: relative;
+    width: fit-content;
+    margin: -10px auto 30px;
+
+    svg {
+      .stroke {
+        stroke: var(--color_button_line_stroke);
+        fill: var(--color_modal);
+      }
+      .rect {
+        fill: var(--color_button_line_stroke);
+        opacity: 0.2;
+      }
+      .g rect {
+        fill: var(--color_modal);
+      }
+    }
+
+    img {
+      position: absolute;
+      top: 47%;
+      left: 51%;
+      transform: translate(-50%, -50%);
+    }
+  }
+
+  .ant-spin.ant-spin-spinning {
+    .ant-spin-dot,
+    svg {
+      width: 40px;
+      height: 40px;
+    }
+  }
+}
+.transfer-modal {
+  &__content {
+    color: var(--color_text_content);
+    font-size: 18px;
+    line-height: 26px;
+    margin-bottom: 30px;
+  }
+}
+
+.resell-processing-modal {
+  text-align: center;
+}
+
+.resell-form,
+.transfer-form {
+  input:-webkit-autofill,
+  input:-webkit-autofill:hover,
+  input:-webkit-autofill:focus,
+  input:-webkit-autofill:active {
+    -webkit-text-fill-color: var(--color_text_content) !important;
+    -webkit-transition: 'color 9999s ease-out, background-color 9999s ease-out';
+    -webkit-transition-delay: 9999s;
+    caret-color: var(--color_text_content);
+    box-shadow: 0 0 0 30px var(--color_modal) inset !important;
+  }
+  .form-item__label {
+    text-transform: none;
+    font-weight: 500;
+    font-size: 18px;
+    margin-bottom: 4px;
+    font-weight: 500;
+    font-size: 18px;
+    line-height: 24px;
+    color: var(--color_text_title);
+  }
+
+  .form-item__description {
+    color: var(--color_text_content);
+    font-size: 14px;
+    margin-bottom: 12px;
+  }
+
+  &__instant-price {
+    white-space: nowrap;
+  }
+  // .error-text {
+  // white-space: nowrap;
+  // }
+
+  &__crypto-unit {
+    flex-wrap: nowrap;
+    &--icon {
+      margin-right: 4px;
+      width: 20px;
+      height: 20px;
+    }
+    &--name {
+      font-size: 16px;
+      font-weight: 600;
+      color: var(--color_text_support);
+    }
+    &--link {
+      display: flex;
+      align-items: center;
+      > img {
+        height: 15px;
+        width: 15px;
+      }
+    }
+  }
+
+  &__select {
+    .resell-form__crypto-unit--name {
+      color: var(--color_text_title);
+    }
+  }
+
+  &__price {
+    color: var(--color_text_content);
+    font-weight: 500;
+  }
+
+  &__info-row {
+    margin-top: 20px;
+    font-size: 20px;
+    color: var(--color_text_title);
+  }
+
+  &__btn-submit {
+    width: 100% !important;
+    margin-top: 16px;
+
+    &:first-of-type {
+      margin-top: 32px;
+    }
+  }
+
+  .form-item {
+    > input.ant-input {
+      color: var(--color_text_content);
+    }
+
+    .ant-select:not(.ant-select-customize-input) .ant-select-selector {
+      padding: 9px 16px;
+      border: 2px solid var(--color_line-stroke);
+      background: var(--color_bg);
+    }
+    .ant-select-arrow {
+      right: 16px;
+    }
+  }
+
+  .ant-input-suffix button {
+    min-width: 76px;
+  }
+
+  &__dropdown {
+    background: var(--color_modal);
+    .rc-virtual-list-holder {
+      @include scrollbars();
+      overflow-y: auto;
+    }
+  }
+}
+
+@media (max-width: $breakpoint_mobile_max) {
+  .resell-modal,
+  .transfer-modal {
+    .ant-modal-body {
+      padding: 32px 16px 20px;
+    }
+  }
+}

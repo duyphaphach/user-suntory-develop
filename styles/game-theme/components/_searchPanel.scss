@@ -1,0 +1,17 @@
+.theme-game .search-panel {
+  div.form-item {
+    .ant-input {
+      padding: 11px 16px;
+
+      &-wrapper {
+        > span.ant-input-group-addon {
+          > button.ant-input-search-button {
+            background: var(--color_primary);
+            border-radius: 0;
+            color: var(--color_primary_text);
+          }
+        }
+      }
+    }
+  }
+}

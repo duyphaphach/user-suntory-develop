@@ -1,0 +1,89 @@
+@mixin nftGameCard($height, $offset, $imgSize) {
+  .nft-game-card {
+    height: #{$height};
+    &__layer3 {
+      width: calc(3 * #{$offset} - 2px);
+      height: calc(3 * #{$offset} - 2px);
+    }
+    &__layer3-border {
+      width: calc(3 * #{$offset});
+      height: calc(3 * #{$offset});
+    }
+    &__layer2,
+    &__layer2-border {
+      clip-path: polygon(
+        0% 0%,
+        calc(100% - 4.5 * #{$offset}) 0%,
+        calc(100% - #{$offset}) calc(3.5 * #{$offset}),
+        calc(100% - #{$offset}) calc(100% - 9 * #{$offset}),
+        calc(100% - 6 * #{$offset}) calc(100% - 9 * #{$offset}),
+        calc(100% - 10.5 * #{$offset}) 100%,
+        0% 100%
+      );
+    }
+    &__layer1,
+    &__layer1-border {
+      clip-path: polygon(
+        #{$offset} #{$offset},
+        calc(100% - 5.5 * #{$offset}) #{$offset},
+        100% calc(5.5 * #{$offset}),
+        100% calc(100% - 3 * #{$offset}),
+        calc(100% - 6 * #{$offset}) calc(100% - 3 * #{$offset}),
+        calc(100% - 7 * #{$offset}) calc(100% - #{$offset}),
+        0 calc(100% - #{$offset})
+      );
+    }
+    &__img {
+      width: calc(100% - 3 * #{$offset});
+      height: #{$imgSize};
+      top: #{$offset};
+      left: #{$offset};
+      clip-path: polygon(
+        0 0,
+        calc(100% - 3 * #{$offset}) 0,
+        100% calc(3 * #{$offset}),
+        100% #{$imgSize},
+        0 #{$imgSize}
+      );
+    }
+    &__info {
+      top: calc(#{$imgSize} + #{$offset} + 12px);
+      left: calc(#{$offset} + 6px);
+      width: calc(100% - 2 *#{$offset} - 8px);
+    }
+  }
+}
+
+@mixin collectionGameCard($edge, $chamfer, $height, $bannerHeight, $imgHeight) {
+  .collection-game-card,
+  .collection-game-card__border {
+    clip-path: polygon(
+      0 0,
+      100% 0,
+      100% calc(100% - #{$chamfer}),
+      calc(100% - #{$chamfer}) 100%,
+      #{$chamfer} 100%,
+      0 calc(100% - #{$chamfer})
+    );
+  }
+  .collection-game-card {
+    &-container {
+      height: #{$height};
+    }
+    &__banner {
+      height: #{$bannerHeight};
+    }
+    &__triangle-left,
+    &__triangle-right {
+      width: #{$edge};
+      height: #{$edge};
+    }
+    &__wrapper-logo {
+      margin-top: calc(-1 * 0.7 * #{$imgHeight});
+    }
+    &__logo {
+      width: #{$imgHeight};
+      height: #{$imgHeight};
+    }
+  }
+}

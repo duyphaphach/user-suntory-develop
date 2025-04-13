@@ -1,0 +1,228 @@
+footer {
+  padding-top: 40px;
+  border-top: 1px solid var(--color_line-stroke);
+  background-color: var(--color_bg_footer);
+
+  .container {
+    grid-template-columns: repeat(4, 25%);
+    gap: 16px;
+    padding-top: 0;
+    padding-bottom: 0;
+  }
+
+  .footer {
+    &__media {
+      width: fit-content;
+    }
+
+    &__navigation {
+      .navigation-wrapper {
+        a {
+          font-weight: 500;
+          font-size: 16px;
+          line-height: 21px;
+          color: var(--color_text_content);
+          display: flex;
+          align-items: center;
+          word-break: break-all;
+          min-width: 0;
+          margin-bottom: 16px;
+
+          &:last-child {
+            margin: 0;
+          }
+        }
+      }
+    }
+
+    &__copyright {
+      margin: 44px 0 0;
+      padding-top: 12px;
+      padding-bottom: 12px;
+      border-top: 1px solid var(--color_line-stroke);
+
+      .container {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+        &.space-between {
+          justify-content: space-between;
+        }
+      }
+
+      &.no-height {
+        height: 1px;
+        background: transparent;
+        padding: 0;
+      }
+
+      .ant-typography {
+        font-weight: normal;
+        font-size: 16px;
+        line-height: 22px;
+        color: var(--color_text_content);
+        margin-bottom: 0;
+        max-width: 100%;
+        text-align: center;
+      }
+    }
+
+    &__section-link {
+      grid-template-columns: 1fr;
+
+      a {
+        font-weight: 500;
+        font-size: 16px;
+        line-height: 21px;
+        color: var(--color_text_content);
+        display: flex;
+        align-items: center;
+        word-break: break-all;
+        min-width: 0;
+
+        &:not(:last-of-type) {
+          margin-bottom: 16px;
+        }
+
+        span {
+          display: flex;
+          align-items: center;
+        }
+
+        .ant-image {
+          margin-right: 8px !important;
+        }
+      }
+    }
+  }
+
+  .logo {
+    margin-bottom: 24px;
+
+    img {
+      max-width: 150px;
+    }
+
+    & + div {
+      font-weight: normal;
+      font-size: 20px;
+      line-height: 27px;
+      letter-spacing: -0.01em;
+      color: var(--color_text_content);
+      max-width: 200px;
+      margin-bottom: 0;
+    }
+  }
+
+  h5.ant-typography {
+    font-weight: 600;
+    font-size: 18px;
+    line-height: 26px;
+    letter-spacing: -0.003em;
+    color: var(--color_text_title);
+    margin-bottom: 20px;
+    text-transform: uppercase;
+  }
+
+  .ellipsis-text {
+    white-space: nowrap;
+    width: 100%;
+    min-width: 0;
+
+    > span {
+      white-space: pre;
+      overflow: hidden;
+      vertical-align: middle;
+    }
+
+    .elip {
+      display: inline-block;
+      text-overflow: ellipsis;
+    }
+
+    .indent {
+      display: inline-flex;
+      justify-content: flex-end;
+      overflow: visible;
+    }
+  }
+}
+
+@media (max-width: $breakpoint_ultra_tablet_max) {
+  footer {
+    .container {
+      grid-template-columns: 1fr 1fr;
+    }
+
+    .footer {
+      &__media {
+        margin-left: 0;
+      }
+
+      &__section {
+        &-logo {
+          grid-column: -1 / 1;
+
+          a {
+            width: fit-content;
+          }
+        }
+      }
+    }
+  }
+}
+
+@media (max-width: $breakpoint_desktop_max) {
+  footer {
+    padding-top: 28px;
+
+    .container {
+      grid-template-columns: 1fr;
+    }
+
+    .footer {
+      &__media {
+        margin-left: 0;
+      }
+
+      &__copyright {
+        margin: 50px 0 0;
+        font-weight: 500;
+        font-size: 14px;
+        line-height: 21px;
+      }
+
+      &__section-link {
+        a {
+          font-size: 14px;
+          line-height: 18px;
+
+          &:not(:last-of-type) {
+            margin-bottom: 12px;
+          }
+        }
+      }
+    }
+
+    .logo {
+      margin-bottom: 12px;
+
+      & + div {
+        font-size: 14px;
+        line-height: 18px;
+        max-width: 147px;
+      }
+    }
+  }
+}
+
+@media (max-width: $breakpoint_tablet_max) {
+  footer {
+    .footer__copyright {
+      .container {
+        flex-direction: column;
+      }
+    }
+  }
+}

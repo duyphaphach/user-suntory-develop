@@ -1,0 +1,65 @@
+.blog {
+  &__item {
+    background-color: var(--color_bg_card);
+    border-radius: 10px;
+    border: 1px solid var(--color_line-stroke);
+    cursor: pointer;
+
+    > .ant-image {
+      width: 100%;
+      margin-bottom: 8px;
+      padding-top: 50%;
+
+      img {
+        width: 100%;
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        height: 100%;
+        max-width: 100%;
+        z-index: 1;
+        object-fit: cover;
+        border-radius: 10px 10px 0 0;
+      }
+
+      .ant-image {
+        &-placeholder {
+          height: 100%;
+        }
+      }
+
+      .ant-skeleton {
+        &-element {
+          height: 100%;
+          width: 100%;
+        }
+        &-input {
+          height: 100%;
+        }
+      }
+    }
+
+    &-content {
+      padding: 0 16px 16px;
+      min-height: 110px;
+
+      .ant-typography {
+        font-weight: normal;
+        font-size: 16px;
+        line-height: 21px;
+        color: var(--color_text_content);
+        margin-bottom: 0;
+      }
+
+      h5.ant-typography {
+        font-weight: 600;
+        font-size: 18px;
+        line-height: 26px;
+        letter-spacing: -0.003em;
+        color: var(--color_text_title);
+        margin-bottom: 4px;
+      }
+    }
+  }
+}

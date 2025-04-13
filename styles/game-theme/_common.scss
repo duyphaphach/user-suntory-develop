@@ -1,0 +1,42 @@
+.theme-game {
+  font-family: var(--font_family), sans-serif;
+
+  .ant-btn.theme-btn {
+    border-radius: 3px;
+    min-height: 52px;
+    font-weight: 700;
+  }
+
+  .ant-modal-wrap {
+    .ant-modal-body {
+      > svg {
+        border: none;
+      }
+    }
+  }
+
+  .password-modal .form-item .ant-input-affix-wrapper {
+    background: transparent;
+    border-radius: 0;
+  }
+
+  .home-page {
+    .title {
+      @media (max-width: $breakpoint_mobile_max) {
+        font-size: 26px;
+        line-height: 32px;
+      }
+    }
+  }
+
+  .collection {
+    &__header {
+      @media (max-width: $breakpoint_mobile_max) {
+        flex-direction: row;
+        .browse-all__button {
+          line-height: 32px;
+        }
+      }
+    }
+  }
+}

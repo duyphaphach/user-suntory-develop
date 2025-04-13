@@ -1,0 +1,182 @@
+.collection {
+  display: flex;
+  flex-wrap: wrap;
+  margin: 40px -7.5px 0;
+
+  &__item {
+    &.col-4 {
+      max-width: 25%;
+    }
+
+    &--wrap {
+      &.row--5 {
+        .countdown__child,
+        .countdown-card__text {
+          font-size: 14px;
+        }
+        .countdown__child__colon {
+          margin: 0 2px;
+        }
+        padding: 14px;
+        .collection {
+          &__title.ant-typography {
+            font-size: 16px;
+            line-height: 21px;
+            margin: 12px 0px 2px 0px;
+          }
+          &__edition.ant-typography {
+            font-size: 14px;
+            line-height: 18px;
+            margin-bottom: 4px;
+          }
+          &__price {
+            font-size: 16px;
+            line-height: 21px;
+
+            &-convert {
+              font-size: 14px;
+              line-height: 18px;
+            }
+          }
+        }
+      }
+
+      &.row--3,
+      &.row--2 {
+        padding: 24px;
+
+        .collection {
+          &__title.ant-typography {
+            font-size: 18px;
+            line-height: 26px;
+            margin: 8px 0px 4px 0px;
+          }
+          &__edition.ant-typography {
+            font-size: 16px;
+            line-height: 21px;
+            margin-bottom: 8px;
+          }
+          &__price {
+            font-size: 18px;
+            line-height: 26px;
+
+            &-convert {
+              font-size: 16px;
+              line-height: 21px;
+            }
+          }
+        }
+      }
+    }
+  }
+  &__image {
+    &--wrap {
+      display: flex;
+      flex-direction: column;
+      height: 100%;
+      position: relative;
+    }
+
+    &.preview {
+      padding-top: 0;
+
+      img {
+        position: initial;
+        transform: none;
+      }
+    }
+  }
+  &__summary {
+    max-width: 525px;
+    margin: 0 auto;
+    &-item {
+      text-align: center;
+
+      &__value {
+        font-weight: bold;
+        font-size: 22px;
+        line-height: 28px;
+        color: var(--color_text_special);
+      }
+      &__name {
+        font-weight: 600;
+        font-size: 18px;
+        line-height: 26px;
+        color: var(--color_text_title);
+        margin-bottom: 4px;
+        white-space: nowrap;
+      }
+    }
+  }
+}
+@media (max-width: $breakpoint_mobile_max) {
+  .collection__summary {
+    &-item {
+      flex: 50%;
+    }
+  }
+}
+
+@media (max-width: $breakpoint_xl_desktop_max) {
+  .collection__item--wrap {
+    &.row--4 {
+      .nft-card__countdown {
+        .countdown-card {
+          padding: 0 6px;
+        }
+        .countdown__child,
+        .countdown-card__text {
+          font-size: 14px;
+        }
+        .countdown__child__colon {
+          margin: 0 2px;
+        }
+      }
+    }
+  }
+}
+
+@media (max-width: $breakpoint_large_desktop_max) {
+  .collection__item--wrap {
+    &.row--5 {
+      .nft-card__countdown {
+        .countdown-card {
+          padding: 0 4px;
+        }
+        .countdown__child,
+        .countdown-card__text {
+          font-size: 12px;
+        }
+        .countdown-card__text {
+          margin-right: 4px;
+        }
+        .countdown__child__colon {
+          margin: 0 2px;
+        }
+      }
+    }
+  }
+}
+
+@media (max-width: $breakpoint_desktop_max) {
+  .collection__item--wrap {
+    &.row--5,
+    &.row--4 {
+      .nft-card__countdown {
+        .countdown-card {
+          padding: 0 8px;
+        }
+        .countdown__child,
+        .countdown-card__text {
+          font-size: 16px;
+        }
+        .countdown-card__text {
+          margin-right: 8px;
+        }
+        .countdown__child__colon {
+          margin: 0 4px;
+        }
+      }
+    }
+  }
+}

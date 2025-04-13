@@ -1,0 +1,58 @@
+.theme-game .header {
+  .announcement {
+    background: var(--color_primary);
+    .title .ant-typography {
+      color: var(--color_header);
+      font-weight: 600;
+    }
+  }
+  &__modal {
+    .ant-modal-content {
+      border-radius: 2px;
+    }
+
+    .desc {
+      color: var(--color_text_content);
+    }
+
+    .btn {
+      border-radius: 0;
+    }
+  }
+
+  .right {
+    > button.theme-btn {
+      min-height: 40px;
+      padding-left: 35px;
+      padding-right: 35px;
+    }
+
+    > .ant-image {
+      border-radius: 3px;
+    }
+  }
+
+  .ant-menu {
+    &-horizontal {
+      .ant-menu-item {
+        a {
+          &.active,
+          &:hover,
+          &:focus,
+          &:active {
+            &::before {
+              height: 2px;
+              background-color: var(--color_primary);
+              bottom: 0;
+              top: auto;
+            }
+          }
+        }
+      }
+    }
+  }
+
+  &__profile {
+    border-radius: 3px;
+  }
+}

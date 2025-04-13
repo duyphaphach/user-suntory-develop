@@ -1,0 +1,145 @@
+.cancel-offer__modal {
+  .ant-modal-body {
+    padding: 32px 64px 40px;
+  }
+
+  .ant-spin {
+    margin: 40px auto 0;
+    display: block;
+  }
+
+  h5.ant-typography {
+    font-weight: 600;
+    font-size: 22px;
+    line-height: 28px;
+    text-align: center;
+    margin-bottom: 20px;
+  }
+
+  .ant-typography {
+    font-weight: 500;
+    font-size: 18px;
+    line-height: 24px;
+    color: var(--color_text_title);
+    margin-bottom: 0;
+  }
+
+  .ant-input-affix-wrapper {
+    border-right-width: 2px !important;
+
+    &:hover,
+    &:focus {
+      border-right-width: 2px !important;
+    }
+  }
+
+  .ant-btn {
+    width: 100%;
+    margin-top: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    .anticon {
+      font-size: 26px !important;
+    }
+
+    svg {
+      fill: var(--color_button_main_text);
+    }
+
+    span {
+      font-weight: 600;
+    }
+  }
+
+  .cancel-offer {
+    &__info {
+      display: grid;
+      align-items: center;
+      column-gap: 30px;
+      grid-auto-flow: column;
+      grid-template-columns: max-content;
+      justify-content: flex-end;
+
+      .ant-typography {
+        max-width: $nft_name_width;
+      }
+
+      .ant-image {
+        max-width: 58px;
+
+        img {
+          height: 100%;
+          width: 100%;
+          object-fit: cover;
+        }
+      }
+
+      .ant-typography {
+        overflow: auto;
+      }
+    }
+
+    &__input-section {
+      text-align: right;
+      .sub-text {
+        display: block;
+        margin-top: 4px;
+        font-weight: 500;
+        font-size: 16px;
+        line-height: 21px;
+        color: var(--color_text_support);
+      }
+
+      .sub-text {
+        margin-top: 0;
+      }
+
+      .quantity {
+        color: var(--color_text_title);
+      }
+    }
+  }
+
+  .cancel-bid {
+    &__item-content {
+      display: flex;
+      align-items: center;
+      justify-content: flex-end;
+
+      .ant-image {
+        max-width: 58px;
+        margin-left: 24px;
+        width: 100%;
+      }
+    }
+
+    &__price {
+      margin-top: 25px;
+      &__detail {
+        text-align: right;
+
+        &--usd {
+          color: var(--color_text_support);
+          font-weight: 500;
+        }
+      }
+    }
+
+    &__loading {
+      margin-top: 32px;
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+  }
+}
+
+@media (max-width: $breakpoint_mobile_max) {
+  .cancel-offer__modal {
+    .ant-modal-body {
+      padding: 32px 16px 40px;
+    }
+  }
+}

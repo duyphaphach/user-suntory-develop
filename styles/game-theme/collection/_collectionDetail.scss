@@ -1,0 +1,58 @@
+.theme-game .collection-detail {
+  overflow: hidden;
+  &__header {
+    &__banner {
+      height: 413px;
+      border-radius: 0;
+    }
+
+    &__logo {
+      width: 125px;
+      height: 125px;
+      margin-top: -93px;
+    }
+
+    &__address {
+      font-size: 16px;
+      line-height: 16px;
+      color: var(--color_text_support);
+    }
+
+    &__description {
+      color: var(--color_text_content);
+      font-weight: 400;
+
+      &.read-more {
+        height: 82px;
+        background: linear-gradient(180deg, rgba(20, 21, 24, 0) 0%, #141518 58.33%);
+      }
+    }
+  }
+}
+
+@media (max-width: $breakpoint_tablet_max) {
+  .theme-game .collection-detail {
+    &__header {
+      &__banner {
+        height: 129px;
+      }
+      &__logo {
+        height: 96px;
+        width: 96px;
+        margin-top: -70px;
+      }
+    }
+  }
+}
+
+@media (max-width: $breakpoint_mobile_max) {
+  .theme-game .collection-detail {
+    &__header {
+      &__description {
+        &.read-more {
+          height: 24px;
+        }
+      }
+    }
+  }
+}

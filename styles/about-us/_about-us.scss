@@ -1,0 +1,71 @@
+.about-us,
+.terms-of-use,
+.privacy-policy,
+.faqs {
+  .title {
+    text-align: center;
+    margin-top: 65px;
+    margin-bottom: 40px;
+    color: var(--color_text_title);
+  }
+  p {
+    word-break: break-word;
+  }
+  .content {
+    max-width: 1238px;
+    color: var(--color_text_content);
+    font-size: 18px;
+    line-height: 26px;
+    margin: 0 auto 25px;
+    background-color: transparent;
+    p a {
+      color: var(--color_button_main_bg);
+    }
+  }
+  .faq-icon__collapse-minus {
+    background: url('../../public/svg/icon_minus_circle.svg');
+  }
+  .faq-icon__collapse-plus {
+    background: url('../../public/svg/icon_plus_circle.svg');
+  }
+  .faq-icon__collapse {
+    width: 20px;
+    height: 20px;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    margin-left: 10px;
+    margin-top: 8px;
+  }
+  .ant-collapse {
+    border: none;
+    background-color: transparent;
+    .ant-collapse-arrow {
+      margin-left: 0;
+      left: 0 !important;
+      top: 2px !important;
+      margin-top: 0;
+    }
+    .ant-collapse-item {
+      border: none;
+      background-color: transparent;
+      .ant-collapse-header {
+        font-size: 18px;
+        font-weight: 600;
+        line-height: 24px;
+        color: var(--color_text_content);
+        padding-top: 0;
+      }
+    }
+    .ant-collapse-content {
+      border: none;
+      background-color: transparent;
+      line-height: 26px;
+      .ant-collapse-content-box {
+        padding: 0;
+        padding-left: 40px;
+        background-color: transparent;
+      }
+    }
+  }
+}

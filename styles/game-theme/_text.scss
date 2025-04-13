@@ -1,0 +1,33 @@
+.theme-game {
+  .form-item__label {
+    font-weight: 700;
+    color: var(--color_text_title);
+    .fw-400 {
+      font-weight: 400;
+    }
+  }
+  .form-item__description {
+    font-weight: 400;
+  }
+  .ant-input-affix-wrapper {
+    input,
+    .ant-input-suffix {
+      font-weight: 700;
+    }
+  }
+  .ant-typography.sub-title {
+    font-weight: 700;
+  }
+  .resell-form__price {
+    font-weight: 400;
+  }
+  .bid__balance {
+    font-weight: 400;
+    .total-amount {
+      font-weight: 400 !important;
+    }
+  }
+  .nft__list-owner__item .ant-btn {
+    font-weight: 700;
+  }
+}

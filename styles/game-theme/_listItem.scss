@@ -1,0 +1,51 @@
+.theme-game .list {
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  &--with-metadata {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+  column-gap: 24px;
+  grid-row-gap: 44px;
+}
+
+@media screen and (max-width: $breakpoint_xl_desktop_max) {
+  .theme-game .list {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    &--with-metadata {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+  }
+}
+
+@media screen and (max-width: $breakpoint_desktop_max) {
+  .theme-game .list {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    &--with-metadata {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+}
+
+@media screen and (max-width: $breakpoint_tablet_max) {
+  .theme-game .list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    &--with-metadata {
+      grid-template-columns: repeat(1, minmax(0, 1fr));
+    }
+  }
+}
+
+@media screen and (max-width: $breakpoint_mobile_max) {
+  .theme-game .list {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+.theme-game {
+  .list {
+    min-height: 330px;
+    &__item {
+      background: unset;
+      height: fit-content;
+    }
+  }
+}

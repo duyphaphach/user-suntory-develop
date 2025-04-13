@@ -1,0 +1,40 @@
+.theme-game .activity-history {
+  h1.ant-typography.title {
+    line-height: 36px;
+  }
+
+  &__filter.tabs.ant-tabs {
+    margin: 20px 0 44px;
+
+    .ant-tabs-nav {
+      .ant-tabs-tab {
+        padding: 8px 32px;
+        border-radius: 0;
+
+        &.ant-tabs-tab-active {
+          div {
+            color: var(--color_button_main_text);
+          }
+        }
+      }
+    }
+  }
+  &__event {
+    .svg--sale {
+      path {
+        fill: $color_red_primary;
+      }
+    }
+    .sale {
+      color: $color_red_primary;
+    }
+  }
+}
+
+@media (max-width: $breakpoint_mobile_max) {
+  .theme-game .activity-history {
+    &__filter.tabs.ant-tabs {
+      margin: 20px 0 44px;
+    }
+  }
+}

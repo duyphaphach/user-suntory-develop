@@ -1,0 +1,17 @@
+.theme-game .ant-tooltip {
+  .ant-tooltip-inner {
+    border-radius: 2px;
+  }
+
+  &.button-tooltip {
+    .ant-tooltip-inner {
+      border-radius: 2px;
+    }
+  }
+}
+
+.theme-game .ant-tooltip.resell-tooltip {
+  .ant-tooltip-inner {
+    border-radius: 2px;
+  }
+}

@@ -1,0 +1,27 @@
+.theme-game .profile {
+  margin: 44px 0 68px;
+
+  .block__right {
+    .upload__right {
+      .ant-btn {
+        border-radius: 3px;
+        color: var(--color_primary_text);
+      }
+
+      &__text {
+        font-size: 14px;
+        line-height: 18px;
+        color: var(--color_text_content);
+      }
+    }
+  }
+  .block__right .my-account__row__title {
+    font-weight: 700;
+  }
+}
+
+@media (max-width: $breakpoint_mobile_max) {
+  .theme-game .profile {
+    margin: 32px 0 42px;
+  }
+}

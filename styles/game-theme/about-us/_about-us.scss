@@ -1,0 +1,17 @@
+.theme-game {
+  .about-us,
+  .terms-of-use,
+  .privacy-policy,
+  .faqs {
+    .title {
+      margin-top: 44px;
+      margin-bottom: 32px;
+      text-align: left;
+    }
+
+    .content {
+      max-width: none;
+      margin: 0 0 25px;
+    }
+  }
+}

@@ -1,0 +1,35 @@
+.series-content {
+  &__rank {
+    width: 50px;
+    height: 16px;
+  }
+  &__nft {
+    &__img {
+      width: 40px;
+      height: 40px;
+      object-fit: contain;
+    }
+    &__text {
+      max-width: 300px;
+      display: inline-block;
+    }
+  }
+  &__table {
+    .ant-table .ant-table-tbody {
+      tr:last-child > td {
+        border-bottom: none;
+      }
+    }
+  }
+}
+
+@media (max-width: $breakpoint_mobile_max) {
+  .series-content {
+    &__nft {
+      &__text {
+        max-width: 100px;
+        display: inline-block;
+      }
+    }
+  }
+}

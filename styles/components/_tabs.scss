@@ -1,0 +1,251 @@
+.tabs {
+  &.ant-tabs {
+    .ant-tabs {
+      &-nav {
+        margin: 0;
+
+        &::before {
+          display: none;
+        }
+
+        &-list {
+          border: 1px solid var(--color_line-stroke);
+          border-bottom: none;
+          border-radius: 16px 16px 0px 0px;
+        }
+      }
+
+      &-tab {
+        padding: 14px 32px;
+
+        & {
+          margin: 0;
+          border: none;
+        }
+
+        &-btn {
+          position: relative;
+          color: var(--color_text_support);
+          font-weight: 600;
+        }
+
+        &-active {
+          .ant-tabs-tab-btn {
+            color: var(--color_text_title);
+
+            &::after {
+              content: '';
+              background-color: var(--color_text_title);
+              width: 100%;
+              height: 4px;
+              position: absolute;
+              bottom: -14px;
+              left: 50%;
+              transform: translateX(-50%);
+            }
+          }
+        }
+      }
+
+      &-content {
+        border: 1px solid var(--color_line-stroke);
+        border-radius: 0 0 16px 16px;
+      }
+
+      &-ink-bar {
+        display: none;
+      }
+    }
+
+    .ant-tabs-tab + .ant-tabs-tab {
+      border-left: 1px solid var(--color_line-stroke);
+    }
+  }
+
+  .ant-tabs-tabpane {
+    max-height: 280px;
+    @include scrollbars();
+    overflow-y: auto;
+  }
+
+  &__child {
+    padding: 42px 44px 42px 32px;
+  }
+
+  &__1 {
+    display: block;
+    color: var(--color_text_support);
+    font-size: 16px;
+    line-height: 22px;
+    word-wrap: break-word;
+  }
+
+  &__2 {
+    height: 100%;
+
+    &__title {
+      display: flex;
+      align-items: center;
+      margin: 0px 0 16px;
+      .ant-typography.subtitle1 {
+        font-size: 18px;
+        line-height: 26px;
+        font-weight: 600;
+      }
+      .ant-image {
+        margin-right: 10px;
+        img {
+          width: 32px;
+          height: 32px;
+        }
+      }
+    }
+
+    &__content {
+      margin-top: 8px;
+      .label {
+        font-weight: 600;
+        font-size: 16px;
+        line-height: 18px;
+      }
+
+      .ant-btn {
+        background-color: transparent;
+        box-shadow: none;
+      }
+
+      .value {
+        word-break: break-all;
+        color: var(--color_text_content);
+
+        * {
+          color: inherit;
+        }
+      }
+
+      .value-address {
+        display: inline-flex;
+        align-items: center;
+        word-break: break-word;
+      }
+
+      .ant-typography-copy {
+        margin-left: 10px;
+        margin-bottom: -2px;
+
+        svg {
+          display: block;
+          width: 18px;
+          height: auto;
+          min-height: 18px;
+        }
+
+        path {
+          fill: var(--color_text_title);
+        }
+      }
+    }
+
+    .label {
+      font-weight: 600;
+      color: var(--color_text_title);
+    }
+
+    &__action {
+      margin-top: 21px;
+
+      button.ant-btn,
+      a.ant-btn {
+        background-color: var(--color_button_main_bg);
+        border: none;
+        padding: 5px 24px !important;
+        height: unset;
+      }
+
+      .anticon-arrow-up {
+        transform: rotate(45deg);
+
+        svg {
+          fill: var(--color_button_main_text);
+        }
+      }
+    }
+
+    .text-no-answer {
+      margin-right: 8px;
+    }
+
+    .anticon-question-circle {
+      cursor: pointer;
+
+      svg {
+        fill: var(--color_button_main_bg);
+      }
+    }
+  }
+
+  &__3 {
+    .artist {
+      &-top {
+        display: flex;
+        align-items: center;
+      }
+
+      &-avatar {
+        width: 40px;
+        height: 40px;
+        border-radius: 50%;
+        overflow: hidden;
+        margin-right: 12px;
+
+        img {
+          width: 100%;
+          height: auto;
+          object-fit: cover;
+        }
+      }
+
+      &-name {
+        font-weight: 500;
+        font-size: 22px;
+        max-width: calc(100% - 60px);
+        color: var(--color_text_title);
+      }
+
+      &-social {
+        margin-top: 10px;
+
+        &__logo {
+          width: 30px;
+          height: auto;
+          margin-right: 16px;
+          margin-top: 10px;
+        }
+      }
+
+      &-description {
+        margin-top: 20px;
+        color: var(--color_text_support);
+      }
+    }
+  }
+}
+
+@media (max-width: $breakpoint_mobile_max) {
+  .tabs__child {
+    padding: 0 20px 0px 16px;
+  }
+  .tabs__2__action {
+    a {
+      width: 100%;
+    }
+  }
+  .ant-tabs-content {
+    padding: 20px 0 24px;
+  }
+  .ant-tabs-nav-list {
+    .ant-tabs-tab {
+      justify-content: center;
+    }
+  }
+}

@@ -1,0 +1,316 @@
+.theme-game {
+  .nft-game-card {
+    position: relative;
+    &__layer1,
+    &__layer2,
+    &__layer3 {
+      border-radius: 3px;
+      position: absolute;
+      width: calc(100% - 2px);
+      height: calc(100% - 2px);
+    }
+
+    &__layer1-border,
+    &__layer2-border,
+    &__layer3-border {
+      border-radius: 4px;
+      position: absolute;
+    }
+
+    &__layer3 {
+      clip-path: polygon(0 0, 100% 0, 100% 100%);
+      top: 1px;
+      right: 1px;
+      background: var(--color_dropdown);
+      z-index: 1;
+    }
+    &__layer3-border {
+      right: 0;
+      clip-path: polygon(0 0, 100% 0, 100% 100%);
+      background: var(--color_line-stroke);
+    }
+    &__layer2 {
+      top: 1px;
+      left: 1px;
+      background: var(--color_dropdown);
+      z-index: 3;
+    }
+    &__layer2-border {
+      width: 100%;
+      height: 100%;
+      background: var(--color_line-stroke);
+      z-index: 2;
+    }
+    &__layer1 {
+      top: 1px;
+      left: 1px;
+      background: var(--color_modal);
+      z-index: 1;
+    }
+    &__layer1-border {
+      width: 100%;
+      height: 100%;
+      background: var(--color_line-stroke);
+      z-index: 0;
+    }
+    &__img {
+      position: absolute;
+      z-index: 3;
+      object-fit: cover;
+      border-radius: 3px;
+    }
+    &__info {
+      position: relative;
+      z-index: 3;
+      color: var(--color_white);
+      font-weight: 700;
+      .list__comming-soon {
+        margin-top: 4px;
+      }
+    }
+    &__name,
+    &__price {
+      font-size: 18px;
+      line-height: 26px;
+    }
+    &__edition {
+      font-size: 16px;
+      line-height: 21px;
+      color: var(--color_text_content);
+      margin: 2px 0;
+      font-weight: normal;
+    }
+    .list__price--game-nft {
+      span {
+        display: block;
+      }
+      .list__price-convert {
+        margin-top: 6px;
+        font-weight: 700;
+        width: fit-content;
+        padding: 7px;
+        color: var(--color_primary);
+        background: $color_bg_green;
+        border-radius: 5px;
+        font-size: 14px;
+        line-height: 12px;
+        &::before {
+          display: none;
+        }
+      }
+    }
+  }
+  .nft-game-card__countdown {
+    margin-top: 8px;
+  }
+  @include nftGameCard(394px, 10px, 250px);
+  .row--4 {
+    @include nftGameCard(470px, 13px, 300px);
+  }
+  .row--3 {
+    @include nftGameCard(587px, 17px, 400px);
+  }
+  .row--2 {
+    @include nftGameCard(938px, 26px, 656px);
+    .nft-game-card {
+      &__name {
+        &::before {
+          content: '';
+          display: block;
+          margin-bottom: 28px;
+        }
+      }
+      &__name,
+      &__price {
+        font-size: 18px;
+        line-height: 26px;
+      }
+      &__edition {
+        font-size: 16px;
+        line-height: 21px;
+        color: var(--color_text_content);
+        margin: 2px 0;
+        font-weight: normal;
+      }
+    }
+  }
+  @media (max-width: $breakpoint_ultra_desktop_max) {
+    .row--5 {
+      @include nftGameCard(360px, 9px, 220px);
+      .countdown__child__value {
+        padding: 6px;
+      }
+    }
+    @include nftGameCard(394px, 10px, 250px);
+    .row--4 {
+      @include nftGameCard(470px, 13px, 300px);
+    }
+    .row--3 {
+      @include nftGameCard(587px, 17px, 400px);
+    }
+    .row--2 {
+      @include nftGameCard(938px, 26px, 656px);
+      .nft-game-card {
+        &__name {
+          &::before {
+            content: '';
+            display: block;
+            margin-bottom: 28px;
+          }
+          font-size: 26px;
+          line-height: 32px;
+        }
+        &__edition {
+          font-size: 20px;
+          line-height: 22px;
+          margin: 16px 0;
+        }
+        .list__price {
+          font-size: 26px;
+          line-height: 36px;
+        }
+        .list__price-convert {
+          font-size: 16px;
+          line-height: 16px;
+        }
+        .list__comming-soon {
+          font-size: 20px;
+          line-height: 18px;
+        }
+        &__countdown {
+          margin-top: 24px;
+          div {
+            font-size: 26px;
+            line-height: 32px;
+          }
+        }
+      }
+    }
+  }
+  @media (max-width: $breakpoint_ultra_desktop_max) {
+    .row--5 {
+      @include nftGameCard(360px, 9px, 220px);
+    }
+    .row--4 {
+      @include nftGameCard(420px, 12px, 260px);
+    }
+    .row--3 {
+      @include nftGameCard(525px, 15px, 350px);
+    }
+    .row--2 {
+      @include nftGameCard(820px, 22px, 540px);
+      .nft-game-card {
+        &__name {
+          &::before {
+            margin-bottom: 20px;
+          }
+        }
+      }
+    }
+  }
+
+  @media (max-width: $breakpoint_xl_desktop_max) {
+    .row--4 {
+      @include nftGameCard(390px, 12px, 230px);
+    }
+    .row--3 {
+      @include nftGameCard(500px, 15px, 325px);
+    }
+    .row--2 {
+      @include nftGameCard(850px, 22px, 600px);
+    }
+  }
+
+  @media (max-width: $breakpoint_large_desktop_max) {
+    .row--5 {
+      @include nftGameCard(320px, 9px, 180px);
+      .countdown__child__value {
+        padding: 4px;
+        font-size: 14px;
+        line-height: 12px;
+      }
+      .countdown__child__colon {
+        margin: 2px;
+      }
+    }
+    .row--4 {
+      @include nftGameCard(360px, 9px, 220px);
+      .countdown__child__value {
+        padding: 4px;
+      }
+    }
+    .row--3 {
+      @include nftGameCard(450px, 15px, 270px);
+    }
+    .row--2 {
+      @include nftGameCard(730px, 22px, 480px);
+      .nft-game-card {
+        &__info {
+          margin-top: 28px;
+        }
+        &__countdown {
+          margin-top: 8px;
+          div {
+            font-size: 14px;
+            line-height: 14px;
+          }
+        }
+      }
+    }
+  }
+
+  @media (max-width: $breakpoint_desktop_max) {
+    .row--5,
+    .row--4,
+    .row--3,
+    .row--2 {
+      @include nftGameCard(428px, 11px, 278px);
+      .nft-game-card {
+        &__info {
+          margin-top: 0;
+        }
+        &__name {
+          font-size: 18px;
+          line-height: 26px;
+          &::before {
+            display: none;
+          }
+        }
+        &__edition {
+          font-size: 16px;
+          line-height: 21px;
+          margin: 2px 0;
+        }
+        .list__price {
+          font-size: 18px;
+          line-height: 26px;
+        }
+        .list__price-convert {
+          font-size: 14px;
+          line-height: 12px;
+        }
+        .list__comming-soon {
+          font-size: 16px;
+          line-height: 14px;
+        }
+      }
+    }
+  }
+}
+
+.nft-game-card__img {
+  &-child {
+    height: 100%;
+    position: relative;
+    > img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+    .nft-game-card__play-btn {
+      top: unset;
+      left: 8px;
+      bottom: 8px;
+    }
+  }
+}

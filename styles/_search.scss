@@ -1,0 +1,157 @@
+.search {
+  &__title {
+    font-size: 30px;
+    font-weight: 600;
+    line-height: 42px;
+    color: var(--color_text_content);
+    display: flex;
+    align-items: baseline;
+    flex-direction: column;
+    margin-bottom: 12px;
+    margin-top: 32px;
+
+    .primary {
+      margin-bottom: 4px;
+      span {
+        color: var(--color_text_title);
+      }
+    }
+    .sub {
+      font-size: 16px;
+      line-height: 21px;
+      font-weight: 500;
+    }
+  }
+
+  &__tab {
+    &__mystery-box {
+      margin-top: 32px;
+    }
+    .ant-tabs-nav {
+      margin-bottom: 0;
+      &::before {
+        border-color: var(--color_line-stroke);
+      }
+    }
+    .ant-tabs-tabpane-active {
+      position: relative;
+      min-height: 400px;
+    }
+    .ant-tabs-nav-list {
+      .ant-tabs-ink-bar {
+        background-color: var(--color_button_main_bg);
+      }
+    }
+    .ant-tabs-tab {
+      font-weight: 600;
+      color: var(--color_text_support);
+      line-height: 21px;
+      &.ant-tabs-tab-active {
+        .ant-tabs-tab-btn {
+          color: var(--color_button_main_bg);
+        }
+      }
+    }
+    .ant-tabs-tab-btn:focus {
+      color: var(--color_button_main_bg);
+    }
+    .ant-tabs-tab-disabled {
+      cursor: pointer;
+    }
+  }
+
+  .ant-spin-spinning {
+    margin: 0 auto;
+    display: block;
+    margin-bottom: 30px;
+  }
+  &__nft-status-select {
+    margin-top: 23px;
+    height: 36px !important;
+    .ant-select-arrow {
+      top: 55%;
+    }
+    .ant-select-dropdown {
+      width: 170px !important;
+    }
+  }
+  .airdorp-list {
+    .list {
+      .list__item {
+        &--wrap {
+          .item-content {
+            .total-claim {
+              font-weight: 500;
+              font-size: 16px;
+              line-height: 21px;
+              color: var(--color_text_content);
+            }
+            .event-ended {
+              border: 2px solid var(--color_line-stroke);
+              color: var(--color_text_content);
+              font-weight: 600;
+              font-size: 15px;
+              line-height: 14px;
+              padding: 10px 12px;
+              border-radius: 8px;
+              line-height: 14px;
+              margin: 5px 0px 5px 0px;
+              width: fit-content;
+            }
+          }
+        }
+      }
+    }
+  }
+  .game-theme {
+    &__search__tab {
+      .ant-tabs-ink-bar,
+      .ant-tabs-ink-bar-animated {
+        background-color: var(--color_primary);
+      }
+      .ant-tabs-nav {
+        &::before {
+          border: 1px solid var(--color_line-stroke);
+        }
+      }
+      .ant-tabs-tab-active {
+        div {
+          color: var(--color_primary) !important;
+        }
+      }
+    }
+    &__select {
+      .ant-select-selector {
+        width: 190px;
+        border-radius: 0%;
+        border: 2px solid var(--color_border);
+      }
+      .ant-select-selection-placeholder {
+        color: var(--color_text_support);
+      }
+      .ant-select-arrow {
+        svg {
+          width: 10px;
+          height: 6px;
+          path {
+            fill: var(--color_text_support);
+          }
+        }
+      }
+    }
+  }
+}
+
+@media screen and (max-width: $breakpoint_mobile_max) {
+  .search {
+    &__title {
+      flex-wrap: wrap;
+      margin-top: 30px;
+      .sub {
+        display: block;
+        width: 100%;
+        margin-top: 10px;
+      }
+    }
+  }
+}

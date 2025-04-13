@@ -1,0 +1,218 @@
+.modal-nft-preview {
+  display: flex;
+  justify-content: center;
+}
+
+.model-viewer__preview {
+  model-viewer {
+    width: 100%;
+    height: $nft_detail_size;
+  }
+}
+.nft-preview {
+  width: $nft_detail_size;
+  height: $nft_detail_size;
+  position: relative;
+  border-radius: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto;
+  video {
+    z-index: 1;
+  }
+
+  .paused {
+    visibility: hidden;
+  }
+
+  .playing {
+    visibility: hidden;
+  }
+
+  &:hover {
+    .paused {
+      visibility: visible;
+    }
+    .playing {
+      visibility: visible;
+    }
+  }
+
+  &__bg {
+    position: absolute;
+    width: $nft_detail_size;
+    height: $nft_detail_size;
+    object-fit: cover;
+    border-radius: 16px;
+  }
+
+  &__after {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    color: var(--color_white);
+    display: block;
+    background: rgba(0, 0, 0, 0.8);
+    border-radius: 10px;
+    display: none;
+    img {
+      width: 0;
+    }
+  }
+  &__audio__wrapper {
+    z-index: 1;
+  }
+  &__audio {
+    width: 100%;
+    height: 100%;
+    &__controller {
+      bottom: 8px !important;
+    }
+    &__img {
+      object-fit: contain;
+      width: $nft_detail_size;
+      height: $nft_detail_size;
+    }
+  }
+  &__video {
+    &__display {
+      width: $nft_detail_size;
+      max-height: $nft_detail_size;
+    }
+  }
+  &__img-content {
+    width: $nft_detail_size;
+    height: $nft_detail_size;
+    border-radius: 16px;
+    object-fit: contain;
+    z-index: 1;
+
+    &--bg-card {
+      background-color: var(--color_bg_card);
+    }
+  }
+}
+.preview--not-3d {
+  display: block;
+  .nft-preview {
+    &__after {
+      display: none;
+    }
+    &__bg {
+      display: none;
+    }
+  }
+}
+.model-viewer__modal {
+  .ant-modal {
+    width: 100vw !important;
+    height: 100vh;
+    margin: 0;
+    top: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  .ant-modal-content {
+    border-radius: 22px;
+    width: 80vh;
+    height: 80vh;
+  }
+  .model-viewer__preview {
+    model-viewer {
+      height: 75vh;
+    }
+  }
+  .ant-modal-footer {
+    display: none;
+  }
+  .ant-modal-close {
+    position: fixed;
+    top: 0px;
+    right: 0px;
+  }
+}
+
+@media (max-width: $breakpoint_large_desktop_max) {
+  .nft-preview,
+  .nft-preview__bg,
+  .nft-preview__img-content,
+  .nft-preview__audio__img {
+    width: $nft_detail_size_lg;
+    height: $nft_detail_size_lg;
+  }
+  .nft-preview__video {
+    &__display {
+      width: $nft_detail_size_lg;
+      max-height: $nft_detail_size_lg;
+    }
+  }
+  .model-viewer__preview {
+    model-viewer {
+      height: $nft_detail_size_lg;
+    }
+  }
+}
+@media (max-width: $breakpoint_small_tablet_max) {
+  .nft-preview,
+  .nft-preview__bg,
+  .nft-preview__img-content,
+  .nft-preview__audio__img {
+    width: $nft_detail_size_md;
+    height: $nft_detail_size_md;
+  }
+  .nft-preview__video {
+    &__display {
+      width: $nft_detail_size_md;
+      max-height: $nft_detail_size_md;
+    }
+  }
+  .model-viewer__preview {
+    model-viewer {
+      height: $nft_detail_size_md;
+    }
+  }
+}
+@media (max-width: $breakpoint_desktop_max) {
+  .nft-preview {
+    margin: 0 auto;
+  }
+  .nft-preview,
+  .nft-preview__bg,
+  .nft-preview__img-content,
+  .nft-preview__audio__img {
+    width: $nft_detail_size_md;
+    height: unset;
+    max-height: $nft_detail_size_md;
+  }
+}
+
+@media (max-width: $breakpoint_mobile_max) {
+  .nft-preview,
+  .nft-preview__bg,
+  .nft-preview__img-content,
+  .nft-preview__audio__img {
+    width: 100%;
+    height: 100%;
+  }
+
+  .nft-preview {
+    &__audio {
+      position: unset !important;
+    }
+    &__video {
+      &__display {
+        width: inherit;
+        max-height: inherit;
+      }
+    }
+  }
+  .model-viewer__preview {
+    model-viewer {
+      height: $nft_detail_size_mobile;
+    }
+  }
+}

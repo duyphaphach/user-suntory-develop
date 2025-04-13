@@ -1,0 +1,21 @@
+.confirm-modal {
+  .ant-modal-body {
+    text-align: center;
+    padding: 36px 69px;
+  }
+
+  &__content {
+    color: var(--color_text_content);
+    font-size: 18px;
+    line-height: 26px;
+    margin: 24px 0 32px;
+  }
+}
+
+@media (max-width: $breakpoint_mobile_max) {
+  .confirm-modal {
+    .ant-modal-body {
+      padding: 32px 16px 20px;
+    }
+  }
+}

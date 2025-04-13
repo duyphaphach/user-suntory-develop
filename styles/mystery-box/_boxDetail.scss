@@ -1,0 +1,71 @@
+.box-detail {
+  &__buy {
+    &--btn {
+      width: 70%;
+      button {
+        margin-top: 24px;
+        width: 100%;
+      }
+    }
+  }
+
+  .countdown {
+    height: unset;
+  }
+
+  &__box-icon {
+    path {
+      stroke: var(--color_text_content);
+    }
+  }
+}
+
+.box-countdown {
+  &__item {
+    border: 2px solid var(--color_line-stroke);
+    border-radius: 16px;
+    padding: 19px 5px;
+    color: var(--color_text_content);
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 85px;
+    font-weight: 700;
+    display: flex;
+    &:not(:last-child) {
+      margin-right: 8px;
+    }
+
+    &__value {
+      color: $color_french_rose;
+      font-size: 26px;
+      line-height: 29px;
+      &--no-value {
+        color: var(--color_text_support);
+      }
+    }
+    &__text {
+      font-size: 14px;
+      line-height: 16px;
+    }
+  }
+}
+@media (max-width: $breakpoint_mobile_max) {
+  .box-countdown {
+    &__item {
+      width: 68px;
+      padding: 10px 5px;
+    }
+  }
+  .box-countdown__item:not(:last-child) {
+    margin-right: 4px;
+  }
+}
+
+.box-card {
+  .social-group {
+    .button-share {
+      background: unset;
+    }
+  }
+}

@@ -1,0 +1,119 @@
+.purchase-history {
+  .table {
+    margin-top: 20px;
+
+    .ant-btn-link {
+      color: var(--color_text_special);
+      font-weight: 500;
+      font-size: 14px;
+      padding: 0;
+      :not(:first-child) {
+        svg path {
+          fill: var(--color_button_main_bg);
+        }
+      }
+      &.shipping-btn {
+        svg path {
+          fill: $color_orange;
+        }
+      }
+
+      &.view-btn {
+        svg {
+          max-width: 24px;
+
+          & > path {
+            fill: var(--color_button_main_bg);
+          }
+        }
+      }
+    }
+
+    .ant-table-cell {
+      font-size: 14px;
+
+      &:first-child {
+        padding-left: 16px;
+      }
+
+      &:last-child {
+        padding-right: 12px;
+      }
+    }
+
+    .ant-table-column-sorters {
+      padding: 0;
+    }
+
+    .ant-empty-text {
+      min-height: 550px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .ant-table-content {
+      @include scrollbars();
+    }
+
+    .type {
+      &__instant-sale {
+        color: $color-chateau-green;
+        font-weight: 500;
+        letter-spacing: 0.1px;
+      }
+
+      &__offering {
+        color: $color_orange_1;
+        font-weight: 500;
+        letter-spacing: 0.1px;
+      }
+      &__box {
+        color: $color_store_button;
+        font-weight: 500;
+        letter-spacing: 0.1px;
+      }
+    }
+  }
+
+  .column {
+    &-name {
+      &__block {
+        display: flex;
+        align-items: center;
+
+        .nft-image {
+          width: 37px;
+          height: auto;
+          border-radius: 3px;
+          margin-right: 8px;
+        }
+
+        .nft-name {
+          max-width: 120px;
+          color: var(--color_text_content);
+        }
+      }
+    }
+
+    &-action {
+      display: flex;
+      justify-content: flex-end;
+    }
+
+    &-gas {
+      &__value {
+        display: flex;
+        align-items: center;
+        gap: 4px;
+      }
+    }
+
+    &-status {
+      .store__status {
+        margin: auto;
+      }
+    }
+  }
+}

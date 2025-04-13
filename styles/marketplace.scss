@@ -1,0 +1,208 @@
+.home-page-marketplace {
+  background-color: #faf9f6;
+  .container {
+    margin: 0 64px;
+  }
+  .ant-carousel {
+    .banner {
+      .ant-typography {
+        font-family: 'Helvetica';
+        line-height: 1.2;
+      }
+      div.ant-typography {
+        font-size: 18px;
+        line-height: 1.5;
+      }
+      .ant-btn.theme-btn {
+        font-family: 'Helvetica';
+        font-weight: 700;
+        padding: 12px 24px;
+        margin-top: 8px;
+        border: 1px solid #ffffff;
+        border-radius: 24px;
+        text-transform: unset;
+        background: transparent;
+      }
+    }
+  }
+  .image-with-text {
+    background-color: #faf9f6;
+    padding: 112px 0;
+    .navigate-link {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+      .button-link {
+        margin-top: 0 !important;
+      }
+      .learn-more-link {
+        display: flex;
+        align-items: center;
+        gap: 4px;
+        font-weight: 400;
+        font-size: 16px;
+        line-height: 1.5;
+        color: #333333;
+      }
+    }
+    .image-with-text__desc {
+      .wrapper {
+        &.image-left {
+          flex-direction: unset;
+          gap: 80px;
+          .content {
+            padding: 0;
+          }
+        }
+        &.image-top {
+          flex-direction: column;
+          gap: 80px;
+          .image {
+            max-width: unset;
+          }
+          .content {
+            width: unset;
+            padding: 0;
+            .content-wrapper {
+              display: flex;
+              & > div {
+                flex: 1;
+              }
+              .title {
+                font-size: 40px;
+              }
+            }
+          }
+        }
+        .content {
+          .content-wrapper {
+            .logo-image {
+              height: 60px;
+            }
+            .title {
+              font-family: 'Helvetica';
+              font-weight: 700;
+              font-size: 48px;
+              line-height: 1.2;
+              max-width: unset;
+              color: #846122;
+              margin: 0;
+            }
+            .subText {
+              font-family: 'Helvetica';
+              font-weight: 400;
+              font-size: 18px;
+              white-space: pre-line;
+              line-height: 1.5;
+              color: #333333;
+            }
+            .button-link {
+              font-family: 'Helvetica';
+              text-wrap: nowrap;
+              border: 1px solid #333333;
+              background: transparent;
+              padding: 12px 24px;
+              border-radius: 24px;
+              color: #333333;
+              font-weight: 700;
+              font-size: 16px;
+            }
+          }
+        }
+      }
+    }
+  }
+  .section-component4 {
+    font-family: 'Helvetica';
+    background-color: #faf9f6;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    .title {
+      font-weight: 700;
+      font-size: 48px;
+      line-height: 1.2;
+      color: #846122;
+      text-align: center;
+    }
+    .sub-title {
+      max-width: 768px;
+      font-weight: 400;
+      font-size: 18px;
+      line-height: 1.5;
+      text-align: center;
+      color: #333333;
+    }
+  }
+  .section-faq {
+    &.container {
+      margin: 0 auto;
+    }
+    .title {
+      font-family: 'Helvetica';
+      font-weight: 700;
+      font-size: 48px;
+      line-height: 1.2;
+      color: #846122;
+    }
+    .description {
+      font-family: 'Helvetica';
+      font-weight: 400;
+      font-size: 18px;
+      max-width: 700px;
+      line-height: 1.5;
+      color: #333333;
+    }
+    .list-question {
+      list-style-type: none;
+      padding: 0;
+      margin-top: 40px;
+      border-bottom: 1px solid #848282;
+      margin-bottom: 112px;
+      .question {
+        font-family: 'Helvetica';
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        font-weight: 700;
+        font-size: 20px;
+        line-height: 1.2;
+        color: #333333;
+        padding: 24px 0;
+        border-top: 1px solid #848282;
+      }
+    }
+  }
+  .section-component5 {
+    background-color: #846122;
+    width: 100%;
+    margin-top: 0;
+    &__description {
+      font-family: 'Helvetica';
+      max-width: 1029px;
+      font-weight: 700;
+      font-size: 36px;
+      line-height: 1.2;
+      margin: 0 auto;
+      text-align: center;
+      color: #ffffff;
+    }
+    .btn-join {
+      font-family: 'Helvetica';
+      font-weight: 700;
+      font-size: 18px;
+      color: #ffffff;
+      border-radius: 24px;
+      padding: 12px 24px;
+      text-transform: unset;
+      border: 1px solid #ffffff;
+    }
+  }
+  .section-component5::before {
+    background-image: url('../public/marketplace/sections-component5-bg.png');
+    opacity: 0.1;
+  }
+  .gallery-image {
+    display: flex;
+  }
+}

@@ -1,0 +1,21 @@
+.theme-game {
+  .box-card__edition  {
+    color: var(--color_sub_text);
+  }
+  .countdown__text {
+    color: var(--color_sub_text);
+    margin-top: 10px;
+  }
+  .box-card__price .price span {
+    color: var(--color_text_title);
+  }
+  .box-card__price .total-price.ant-typography.subtitle1 {
+    &::after, &::before {
+      display: none;
+    }
+    padding: 3px 8px;
+    color: var(--color_primary);
+    background: rgba(92, 248, 93, 0.4);
+    border-radius: 5px;
+  }
+}

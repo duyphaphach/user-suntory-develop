@@ -1,0 +1,23 @@
+stages:
+  - build
+build-code-job:
+  stage: build
+  tags:
+    - suntory-baremetal-build
+  rules:
+    - if: $CI_COMMIT_BRANCH == "develop"
+  script:
+    - whoami
+    - hostname -I
+    - curl -H "Content-Type:application/json" -X POST https://chat.googleapis.com/v1/spaces/AAAAgbZ-Uw4/messages?key=AIzaSyDdI0hCZtE6vySjMm-WEfRq3CPzqKqqsHI\&token=8Wj_2npKDebIjJ15ZOI5Ifk8Vr9_dB6j24WhUvOFUDI -d "{\"text\":\"Start build suntory-user dev:\nLink:$CI_JOB_URL\nUser:$GITLAB_USER_NAME\nMessage:$CI_COMMIT_MESSAGE\nBranch:$CI_COMMIT_BRANCH\"}";
+    - cd /home/gitlab-runner/suntory/user-suntory
+    - pwd
+    - git pull
+    - source ~/.nvm/nvm.sh
+    - npm run build:dev
+    - pm2 restart dev-user-suntory
+  after_script:
+    - if [[ $CI_JOB_STATUS == "failed" ]];
+      then curl -H "Content-Type:application/json" -X POST https://chat.googleapis.com/v1/spaces/AAAAgbZ-Uw4/messages?key=AIzaSyDdI0hCZtE6vySjMm-WEfRq3CPzqKqqsHI\&token=8Wj_2npKDebIjJ15ZOI5Ifk8Vr9_dB6j24WhUvOFUDI -d "{\"text\":\"End build suntory-user develop Error...\"}"; 
+      else curl -H "Content-Type:application/json" -X POST https://chat.googleapis.com/v1/spaces/AAAAgbZ-Uw4/messages?key=AIzaSyDdI0hCZtE6vySjMm-WEfRq3CPzqKqqsHI\&token=8Wj_2npKDebIjJ15ZOI5Ifk8Vr9_dB6j24WhUvOFUDI -d "{\"text\":\"End build suntory-user develop success...\"}"; 
+      fi

@@ -1,0 +1,260 @@
+export default {
+  header: {
+    key: 'header',
+    direction: 'HZ',
+    horizontalGap: 44,
+    verticalGap: 10,
+    align: 'center',
+    components: {
+      logo: {
+        type: 'Logo',
+        key: 'header-logo',
+        position: 'Left',
+        image: '',
+        color: '#110C3B',
+        span: '180px',
+        fullWidth: false,
+      },
+      list: {
+        type: 'List',
+        key: 'header-list',
+        className: 'container-right',
+        components: {
+          navigation: {
+            type: 'Navigation',
+            key: 'header-list-navigation',
+            position: 'Left',
+            image: '',
+            color: '#110C3B',
+            span: '180px',
+            background: '#3772FF',
+            buttonType: 'primary',
+          },
+          mobile: {
+            type: 'Mobile',
+            key: 'header-list-mobile',
+            className: 'right',
+            components: {
+              searchBar: {
+                type: 'SearchBar',
+                key: 'header-list-mobile-searchBar',
+                placeHolder: 'Search NFT',
+              },
+              button: {
+                type: 'Button',
+                key: 'header-list-mobile-button',
+                text: 'Connect Wallet',
+                background: 'var(--color_button_main_bg)',
+                color: 'var(--color_button_main_text)',
+                buttonType: 'primary',
+              },
+            },
+          },
+        },
+      },
+    },
+  },
+  footer: {
+    direction: 'HZ',
+    horizontalGap: 20,
+    verticalGap: 10,
+    key: 'footer',
+    components: {
+      logo: {
+        type: 'Logo',
+        key: 'footer-logo',
+        position: 'Left',
+        image: '',
+        color: '#110C3B',
+        subText: '',
+        fullWidth: false,
+        className: 'footer__section-logo',
+      },
+      list1: {
+        type: 'List',
+        key: 'footer-list1',
+        direction: 'HZ',
+        className: 'footer__section-link',
+        horizontalGap: 10,
+        components: {
+          section1: {
+            type: 'Link:Section',
+            key: 'footer-list1-section1',
+            direction: 'VT',
+            text: 'About',
+            components: {
+              list: {
+                type: 'List',
+                key: 'footer-list1-section1-list',
+                direction: 'VT',
+                components: {
+                  linkAboutUs: {
+                    type: 'Link',
+                    key: 'footer-list1-section1-list-linkAboutUs',
+                    name: 'About Us',
+                    link: 'site/about',
+                    img: '',
+                  },
+                  linkBlog: {
+                    type: 'Link',
+                    key: 'footer-list1-section1-list-linkBlog',
+                    name: 'Blogs',
+                    link: '/blog',
+                    img: '',
+                  },
+                  linkTermsOfService: {
+                    type: 'Link',
+                    name: 'Terms of Service',
+                    key: 'footer-list1-section1-list-linkTermsOfService',
+                    link: 'site/term',
+                    img: '',
+                  },
+                  linkPrivacyPolicy: {
+                    type: 'Link',
+                    name: 'Privacy Policy',
+                    key: 'footer-list1-section1-list-linkPrivacyPolicy',
+                    link: 'site/privacy',
+                    img: '',
+                  },
+                  linkFAQs: {
+                    type: 'Link',
+                    name: 'FAQs',
+                    key: 'footer-list1-section1-list-linkFAQs',
+                    link: 'site/faqs',
+                    img: '',
+                  },
+                },
+              },
+            },
+          },
+          section2: {
+            type: 'Link:Section',
+            key: 'footer-list1-section2',
+            direction: 'VT',
+            text: 'Contact Us',
+            components: {
+              list: {
+                type: 'List',
+                key: 'footer-list1-section2-list',
+                direction: 'VT',
+                components: {
+                  email: {
+                    type: 'Link',
+                    key: 'footer-list1-section2-list-email',
+                    name: '',
+                    link: '',
+                    img: 'email',
+                  },
+                  tel: {
+                    type: 'Link',
+                    key: 'footer-list1-section2-list-tel',
+                    name: '',
+                    link: '',
+                    img: 'tel',
+                  },
+                },
+              },
+            },
+          },
+        },
+      },
+      list2: {
+        type: 'List',
+        key: 'footer-list2',
+        direction: 'HZ',
+        className: 'footer__media',
+        components: {
+          section: {
+            type: 'Link:Section',
+            key: 'footer-list2-section',
+            direction: 'VT',
+            text: 'Social Media',
+            components: {
+              list: {
+                type: 'List',
+                key: 'footer-list2-section-list',
+                direction: 'HZ',
+                horizontalGap: 20,
+                components: {
+                  twitter: {
+                    type: 'Link',
+                    key: 'footer-list2-section-list-twitter',
+                    name: '',
+                    link: '',
+                    img: 'twitter',
+                  },
+                  medium: {
+                    type: 'Link',
+                    key: 'footer-list2-section-list-medium',
+                    name: '',
+                    link: '',
+                    img: 'medium',
+                  },
+                  telegram: {
+                    type: 'Link',
+                    key: 'footer-list2-section-list-telegram',
+                    name: '',
+                    link: '',
+                    img: 'telegram',
+                  },
+                  discord: {
+                    type: 'Link',
+                    key: 'footer-list2-section-list-discord',
+                    name: '',
+                    link: '',
+                    img: 'discord',
+                  },
+                  instagram: {
+                    type: 'Link',
+                    key: 'footer-list2-section-list-instagram',
+                    name: '',
+                    link: '',
+                    img: 'instagram',
+                  },
+                },
+              },
+            },
+          },
+        },
+      },
+    },
+  },
+  banner: {
+    key: 'banner',
+    images: [],
+    text: '',
+    subText: '',
+  },
+  highlight: {
+    direction: 'HZ',
+    key: 'highlight',
+    components: {
+      list: {
+        type: 'List',
+        key: 'highlight-list',
+        direction: 'HZ',
+        className: 'highlight__content',
+        span: 18,
+        order: 1,
+        components: {
+          image: {
+            type: 'Highlight:Image',
+            order: 1,
+            key: 'highlight-list-image',
+          },
+          info: {
+            type: 'Highlight:Info',
+            key: 'highlight-list-info',
+            order: 2,
+          },
+        },
+      },
+      more: {
+        type: 'Highlight:More',
+        key: 'highlight-more',
+        span: 6,
+        order: 2,
+      },
+    },
+  },
+};

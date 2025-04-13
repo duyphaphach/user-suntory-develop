@@ -1,0 +1,16 @@
+version: '3.8'
+services:
+  suntory-user-dev:
+    image: suntory-user-dev
+    container_name: suntory-user-dev
+    ports:
+      - ${APP_PORT}:${APP_PORT}
+    env_file:
+      - .env
+    networks:
+      - suntory-user-network
+    extra_hosts:
+      - 'host.docker.internal:host-gateway'
+networks:
+  suntory-user-network:
+    driver: bridge

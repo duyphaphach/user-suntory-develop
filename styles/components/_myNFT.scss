@@ -1,0 +1,111 @@
+.my-nft-modal {
+  .ant-modal-body {
+    padding: 96px;
+  }
+
+  &__title {
+    margin-top: 30px;
+    display: block;
+  }
+
+  &__list-tag {
+    margin-top: 10px;
+
+    .ant-tag {
+      background: var(--color_bg);
+      border-radius: 30px;
+      color: var(--color_text_content);
+      font-weight: 600;
+      padding: 4px 16px;
+      border: none;
+      font-size: 16px;
+      line-height: 21px;
+      margin-top: 10px;
+    }
+  }
+
+  &__edition {
+    margin: 20px 0;
+    color: var(--color_text_content);
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 21px;
+  }
+
+  &__tab.ant-tabs {
+    margin-top: 36px;
+
+    .ant-tabs {
+      &-nav-list {
+        background-color: var(--color_bg);
+      }
+
+      &-content {
+        &-holder {
+          padding: 0;
+          background-color: var(--color_bg);
+        }
+      }
+    }
+  }
+}
+
+.modal-revealed {
+  &__img-revealing {
+    height: 350px;
+    object-fit: contain;
+    margin: -40px;
+  }
+  .confirm-modal__content {
+    text-align: left;
+    gap: 20px 16px;
+    .list__item {
+      background: unset;
+    }
+  }
+}
+
+.my-nft-rank-wrapper {
+  background: rgba(0, 0, 0, 0.3);
+  position: absolute;
+  z-index: 4;
+  top: 8px;
+  left: 8px;
+  border-radius: 30px;
+  padding: 3px 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  img {
+    height: 16px;
+  }
+}
+
+@media (max-width: $breakpoint_mobile_max) {
+  .my-nft-modal {
+    .ant-modal-content {
+      margin: 0 8px;
+    }
+    .ant-modal-body {
+      padding: 80px 14px 40px;
+    }
+
+    .tabs.ant-tabs {
+      .ant-tabs-tab {
+        padding: 14px 10px;
+      }
+    }
+  }
+  .modal-revealed {
+    .ant-modal {
+      padding: 0 16px;
+    }
+    .confirm-modal__content {
+      max-height: 400px;
+      padding: 0 16px;
+      .list__image {
+        max-height: 300px;
+      }
+    }
+  }
+}

@@ -1,0 +1,50 @@
+.my-account-modal {
+  &__container {
+    width: 100%;
+    max-width: 384px;
+    margin: auto;
+  }
+
+  .title {
+    text-align: center;
+    line-height: 48px;
+  }
+
+  .form-item {
+    &__label {
+      color: var(--color_text_title);
+      font-size: 16px;
+      font-weight: 500;
+      text-transform: none;
+      margin-bottom: 0;
+      line-height: 21px;
+    }
+  }
+
+  .field-username {
+    margin-top: 24px;
+  }
+
+  .field-email {
+    margin-top: 12px;
+  }
+
+  .form-button {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    margin-top: 40px;
+  }
+
+  .button-submit {
+    width: unset;
+    font-weight: 700;
+    line-height: 36px;
+  }
+
+  .ant-btn-link {
+    margin-top: 24px;
+    color: var(--color_text_support);
+    font-weight: 500;
+  }
+}

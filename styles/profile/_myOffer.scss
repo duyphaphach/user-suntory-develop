@@ -1,0 +1,122 @@
+.my-offer {
+  &__price {
+    max-width: 200px;
+  }
+  .table {
+    margin-top: 20px;
+
+    .ant-table-column-sorters {
+      padding: 0;
+    }
+
+    .ant-table-cell {
+      padding: 12px 8px;
+
+      &:first-child {
+        padding-left: 10px;
+      }
+
+      &:last-child {
+        padding-right: 10px;
+      }
+
+      .nft-name {
+        overflow: hidden;
+        text-overflow: ellipsis;
+        display: -webkit-box;
+        -webkit-line-clamp: 2;
+        -webkit-box-orient: vertical;
+        max-width: 90px;
+      }
+    }
+
+    .ant-btn-link {
+      color: var(--color_text_special);
+      font-weight: 500;
+      font-size: inherit;
+    }
+
+    .ant-table-cell {
+      white-space: nowrap;
+    }
+
+    .ant-empty-text {
+      min-height: 550px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+
+      .image-no-data {
+        path {
+          fill: var(--color_text_support);
+        }
+      }
+
+      .text-no-data {
+        margin-top: 16px;
+        color: var(--color_text_support);
+      }
+    }
+
+    .ant-table-content {
+      @include scrollbars();
+    }
+  }
+
+  .column {
+    &-name {
+      &__block {
+        display: flex;
+        align-items: center;
+
+        .nft-image {
+          width: 37px;
+          height: auto;
+          border-radius: 3px;
+          margin-right: 8px;
+        }
+      }
+    }
+
+    &-status {
+      .store__status {
+        margin: auto;
+        border-width: 2px;
+        width: 100%;
+      }
+    }
+  }
+
+  &__type {
+    font-weight: 500;
+
+    &--bid {
+      color: $color_status_red_text;
+    }
+    &--offer {
+      color: $color_status_blue_text;
+    }
+  }
+
+  &__name {
+    a {
+      color: var(--color_text_content);
+    }
+  }
+}
+
+@media (max-width: $breakpoint_ultra_tablet_max) {
+  .my-offer {
+    &__price {
+      max-width: 150px;
+    }
+  }
+}
+@media (max-width: $breakpoint_desktop_max) {
+  .my-offer {
+    &__price {
+      max-width: 120px;
+    }
+  }
+}

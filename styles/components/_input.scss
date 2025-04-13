@@ -1,0 +1,47 @@
+.input {
+  span.required {
+    color: $color_thunderbird;
+  }
+
+  .ant-input,
+  .ant-input-affix-wrapper {
+    border-radius: 12px;
+  }
+
+  &__label {
+    color: var(--color_white);
+    font-size: 16px;
+    font-weight: 500;
+    display: flex;
+    justify-content: space-between;
+    &--level {
+      &-item {
+        height: 4px;
+        width: 10px;
+        background-color: var(--color_bg);
+        display: inline-block;
+        margin-right: 6px;
+      }
+    }
+    &--low {
+      background-color: $color_red_2;
+      color: $color_red_2;
+    }
+    &--medium {
+      background-color: $color_orange_1;
+      color: $color_orange_1;
+    }
+    &--high {
+      background-color: $color_green_1;
+      color: $color_green_1;
+    }
+    &--level {
+      &-title {
+        margin-left: 2px;
+        background-color: transparent;
+        font-size: 14px;
+        font-weight: 500;
+      }
+    }
+  }
+}

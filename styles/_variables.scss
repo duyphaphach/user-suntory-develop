@@ -1,0 +1,85 @@
+// size screen responsive
+// Small devices (landscape phones, 576px and up)
+// Extra large devices (large desktops, 1200px and up)
+// Large devices (desktops, 992px and up)
+// Medium devices (tablets, 768px and up)
+$breakpoint_mobile_md: 374px;
+$breakpoint_mobile_max: 575px;
+$breakpoint_tablet_max: 767px;
+$breakpoint_desktop_max: 991px;
+$breakpoint_small_tablet_max: 1023px;
+$breakpoint_ultra_tablet_max: 1151px;
+$breakpoint_large_desktop_max: 1279px;
+$breakpoint_xl_desktop_max: 1441px;
+$breakpoint_ultra_desktop_max: 1600px;
+$breakpoint_mega_desktop_max: 1919px;
+
+//Color
+$color_thunderbird: #d93915;
+$color_primary: #3772ff;
+$color_red_2: #cf0000;
+$color_gray_3: #e6e6e6;
+$color_gray_5: #f7f7fb;
+$color_gray_12: #e5ecff;
+$color_btn_disabled: #8b8ea9;
+$color_orange_1: #dc6a00;
+$color_orange_2: #f9eee4;
+$color_green_1: #00b21d;
+$color_link: #5721ce;
+$color-chateau-green: #45b26b;
+$color_medium_purple: #9757d7;
+$color_french_rose: #ef466f;
+$color_boulder: #797979;
+$color_store_button: #7666ff;
+$color_red_3: #fcdae2;
+$color_red_4: #ff0a6c;
+$color_black: #23262f;
+$color_black_2: #000000;
+$color_white: #ffffff;
+$color_carousel_dot_active: #252934;
+$color_carousel_dot: #e6e8ec;
+$color_red_primary: #ff224a;
+$color_slick_arrow_dark: #848c9c;
+$color_mercury: #e2e2e2;
+
+$color_status_red_text: #ef466f;
+$color_status_red_border: 2px solid #ef466f;
+$color_status_green_text: #45b26b;
+$color_status_green_border: 2px solid #45b26b;
+$color_status_gray_text: #797979;
+$color_status_gray_border: 2px solid #797979;
+$color_status_blue_text: #3772ff;
+$color_status_blue_border: 2px solid #3772ff;
+$color_status_yellow_text: #dc6a00;
+$color_status_yellow_border: 2px solid #dc6a00;
+$color_status_red_text: #ff7d3e;
+$color_status_red_bg: rgba(239, 70, 111, 0.1);
+$color_status_green_bg: rgba(69, 178, 107, 0.1);
+$color_status_gray_bg: rgba(121, 121, 121, 0.1);
+$color_status_blue_bg: rgba(55, 114, 255, 0.1);
+$color_status_yellow_bg: rgba(220, 106, 0, 0.1);
+$color_bg_green: rgba(92, 248, 93, 0.4);
+$color_bg_brown: rgba(255, 125, 62, 0.4);
+$color_logo_bg: #393939;
+
+$color_orange: #e6a500;
+
+//FontSize
+$top_page_font_size: 14px;
+$title_page_size: 16px;
+$title_section_size: 42px;
+$content_sction_size: 18px;
+$content_sction_small: 16px;
+$font_size_base: 16px;
+
+$form_item_height: 52px;
+$form_item_small_height: 40px;
+
+$nft_detail_size: 544px;
+$nft_detail_size_lg: 476px;
+$nft_detail_size_md: 422px;
+$nft_detail_size_mobile: 300px;
+
+$nft_highlight_width: 448px;
+$nft_highlight_height: 560px;
+$nft_name_width: 230px;

@@ -1,0 +1,113 @@
+.theme-game .form-item {
+  &__label__help-icon {
+    svg path {
+      fill: var(--color_primary);
+    }
+  }
+
+  .ant-select-dropdown {
+    padding: 0 16px;
+    border-radius: 0;
+    background: var(--color_dropdown);
+    box-shadow: 0px 16px 64px rgba(31, 47, 70, 0.2);
+
+    .ant-select-item {
+      padding: 16px 0;
+      font-weight: 600;
+
+      &:not(:last-child) {
+        border-bottom: 1px solid var(--color_text_support);
+      }
+    }
+  }
+
+  .ant-select {
+    &:not(.ant-select-customize-input) .ant-select-selector {
+      border-radius: 0;
+    }
+  }
+
+  .ant-select-arrow {
+    right: 10px;
+  }
+}
+
+.theme-game .default-form {
+  .form-item {
+    > input {
+      border-radius: 0;
+
+      &::placeholder {
+        color: var(--color_text_support);
+      }
+    }
+  }
+
+  &__select {
+    .ant-select-selector {
+      border-radius: 0 !important;
+    }
+  }
+
+  .ant-input-affix-wrapper,
+  .ant-input-wrapper {
+    border-radius: 0;
+  }
+
+  .ant-input-suffix button {
+    min-height: 40px;
+    border-radius: 0;
+    font-size: 16px;
+    line-height: 16px;
+    font-weight: 700;
+    margin-right: -10px;
+  }
+
+  &__dropdown {
+    background: var(--color_dropdown);
+    border-radius: 0;
+  }
+}
+
+.theme-game .store__status {
+  text-transform: uppercase;
+}
+
+.theme-game .section__banner {
+  .ant-carousel {
+    .slick {
+      &-dots {
+        li {
+          &.slick-active {
+            button {
+              background: var(--color_primary);
+            }
+          }
+          button {
+            background: var(--color_line-stroke);
+          }
+        }
+      }
+    }
+  }
+}
+
+.theme-game {
+  .categories__item > .ant-image {
+    border-radius: 3px;
+  }
+  .categories__item__name {
+    border-radius: 3px;
+  }
+}
+
+.theme-game {
+  .modal-shipping {
+    .detail--only {
+      border-radius: 0 0 2px 2px;
+    }
+    &__detail {
+      background: $color_black;
+    }
+  }
+}

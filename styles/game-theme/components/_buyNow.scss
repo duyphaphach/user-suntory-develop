@@ -1,0 +1,34 @@
+.theme-game .buy-now {
+  &__modal {
+    .checkout {
+      .price-usd.caption {
+        &.ant-typography {
+          color: var(--color_text_content);
+          font-weight: 400;
+        }
+      }
+    }
+
+    .authorizing,
+    .approve,
+    .complete,
+    .finish {
+      &__description {
+        span {
+          color: var(--color_text_content);
+          font-weight: 600;
+        }
+      }
+    }
+
+    .complete__block img {
+      border: 2px solid var(--color_primary);
+    }
+  }
+  &__select-payment {
+    border-radius: 0;
+    .ant-col.active {
+      color: var(--color_primary_text);
+    }
+  }
+}

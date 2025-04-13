@@ -1,0 +1,17 @@
+.theme-game {
+  .purchase-history {
+    .ant-tabs-nav {
+      margin-bottom: 0;
+    }
+    .ant-tabs-nav .ant-tabs-tab {
+      font-size: 30px;
+      line-height: 36px;
+    }
+    .table .ant-table-cell {
+      font-size: 16px;
+      * {
+        font-size: 16px;
+      }
+    }
+  }
+}

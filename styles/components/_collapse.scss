@@ -1,0 +1,122 @@
+.nft {
+  .collapse-list {
+    padding: 14px 22px;
+    margin-top: 58px;
+    border-radius: 16px;
+    border: 1px solid var(--color_line-stroke);
+    background: var(--color_bg);
+    .ant-collapse-item {
+      border: none;
+      .ant-collapse-header {
+        padding: 8px 0;
+        font-size: 18px;
+        line-height: 24px;
+        font-weight: 600;
+        display: flex;
+        align-items: center;
+        color: var(--color_text_title);
+      }
+      .ant-collapse-content {
+        border: none;
+        &-box {
+          padding: 2px 40px 8px;
+          background: var(--color_bg);
+        }
+      }
+    }
+    &__expand-icon {
+      width: 20px;
+      height: 20px;
+      margin-right: 18px;
+
+      path {
+        fill: var(--color_button_main_bg);
+      }
+    }
+    .collapse_child {
+      &.nft-description {
+        color: var(--color_text_content);
+        word-break: break-word;
+        white-space: pre-line;
+      }
+      .artist {
+        &-top {
+          display: flex;
+          align-items: center;
+        }
+
+        &-avatar {
+          width: 40px;
+          height: 40px;
+          border-radius: 50%;
+          overflow: hidden;
+          margin-right: 12px;
+
+          img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+          }
+        }
+
+        &-name {
+          font-weight: 600;
+          font-size: 18px;
+          line-height: 26px;
+          color: var(--color_text_title);
+        }
+
+        &-social {
+          &__logo {
+            width: 30px;
+            height: auto;
+            margin-right: 16px;
+          }
+        }
+
+        &-description {
+          margin-top: 12px;
+          color: var(--color_text_content);
+          word-break: break-word;
+        }
+      }
+    }
+  }
+}
+.whitelist-tabs {
+  .ant-typography {
+    color: var(--color_text_title);
+  }
+  .d-flex {
+    display: flex;
+  }
+
+  .align-items-center {
+    align-items: center;
+  }
+
+  .ml-2 {
+    margin-left: 0.5rem;
+  }
+
+  .purchase-limit {
+    color: var(--color_text_title);
+  }
+  .ant-typography-copy path {
+    fill: var(--color_text_title);
+  }
+}
+@media (max-width: $breakpoint_mobile_max) {
+  .nft {
+    .collapse-list {
+      padding: 8px 16px;
+      .ant-collapse-item {
+        .ant-collapse-content {
+          &-box {
+            padding: 8px 0px;
+          }
+        }
+      }
+    }
+  }
+}

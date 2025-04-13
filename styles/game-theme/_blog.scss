@@ -1,0 +1,42 @@
+.theme-game {
+  .blog__item {
+    background: #1e2025;
+    border-radius: 4px;
+    .ant-image img {
+      border-radius: 3px 3px 0px 0px;
+    }
+  }
+  .blog-detail .related__img {
+    border-radius: 3px;
+  }
+  .blog-card__img,
+  .blog-card__highlight-img,
+  .blog-detail__featured-img {
+    border-radius: 0;
+  }
+  .blog-card.blog-card--item {
+    border-radius: 3px;
+    overflow: hidden;
+    .blog-card__img {
+      border-radius: 0;
+    }
+  }
+
+  .blog {
+    .ant-carousel {
+      .slick-dots-bottom {
+        li,
+        li button {
+          background: var(--color_text_support);
+        }
+        li {
+          &.slick-active {
+            button {
+              background: var(--color_primary);
+            }
+          }
+        }
+      }
+    }
+  }
+}

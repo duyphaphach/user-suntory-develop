@@ -1,0 +1,12 @@
+.theme-game .ant-input {
+  border-radius: 3px;
+
+  &::placeholder {
+    color: var(--color_text_support);
+  }
+}
+
+.theme-game .ant-input-group-addon:last-child {
+  border-top-right-radius: 3px;
+  border-bottom-right-radius: 3px;
+}

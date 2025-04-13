@@ -1,0 +1,218 @@
+.table {
+  .ant-table {
+    border-radius: 16px;
+    border: 1px solid var(--color_line-stroke);
+    color: var(--color_text_content);
+    font-weight: 500;
+    overflow: hidden;
+    background: var(--color_bg);
+
+    &-content {
+      border-radius: 16px;
+    }
+
+    &-container::before {
+      border-top-left-radius: 15px;
+      border-bottom-left-radius: 15px;
+    }
+
+    &-container::after {
+      border-top-right-radius: 15px;
+      border-bottom-right-radius: 15px;
+    }
+
+    &-thead {
+      > tr > th {
+        border-color: var(--color_line-stroke);
+      }
+
+      th {
+        background-color: var(--color_table);
+        color: var(--color_text_title);
+        padding: 13px 16px;
+        line-height: 18px;
+        font-size: 14px;
+      }
+
+      .ant-table-column-has-sorters {
+        &:hover {
+          background-color: var(--color_table);
+        }
+        div {
+          padding: 0;
+        }
+      }
+    }
+    &-tbody {
+      > tr > td {
+        border-color: var(--color_line-stroke);
+      }
+      tr {
+        &.ant-table-placeholder:hover > td {
+          background: var(--color_bg);
+        }
+        td {
+          font-size: 14px;
+          line-height: 18px;
+          padding: 10px 16px;
+        }
+      }
+
+      tr.ant-table-row:hover > td {
+        background: var(--color_table);
+      }
+    }
+  }
+
+  .ant-table-row {
+    &:not(:last-child) {
+      .ant-table-cell {
+        border-bottom: 1px solid var(--color_line-stroke);
+      }
+    }
+
+    .ant-table-column-sort {
+      background-color: var(--color_bg);
+    }
+  }
+
+  .ant-pagination {
+    text-align: right;
+    padding: 20px 0;
+    background-color: transparent;
+    position: relative;
+
+    svg {
+      fill: var(--color_text_support);
+    }
+    li {
+      width: 24px;
+      min-height: 24px;
+      a {
+        font-size: 14px;
+        color: var(--color_text_support);
+        line-height: 24px;
+        font-weight: 500;
+
+        .ant-pagination-item-ellipsis {
+          color: var(--color_text_support);
+        }
+      }
+    }
+
+    &-options {
+      margin-top: 15px;
+      @media (min-width: ($breakpoint_mobile_max + 1)) {
+        position: absolute;
+        left: 0;
+        top: 50%;
+        transform: translateY(-50%);
+        margin-top: 0;
+      }
+    }
+
+    .ant-select {
+      .ant-select-selector {
+        border-radius: 18px;
+        padding: 6px 16px;
+        height: unset;
+        border: 1px solid var(--color_line-stroke);
+        background: var(--color_bg);
+      }
+
+      .ant-select-selection-item {
+        color: var(--color_text_content);
+        font-weight: 500;
+        font-size: 14px;
+      }
+    }
+    &-item {
+      font-family: inherit;
+    }
+
+    &-item-active {
+      background-color: var(--color_button_main_bg);
+      border: none;
+      border-radius: 50%;
+
+      a {
+        color: var(--color_button_main_text) !important;
+      }
+    }
+
+    .ant-select {
+      &-dropdown {
+        border-radius: 10px;
+        padding: 0 10px;
+        background: var(--color_bg);
+      }
+
+      .rc-virtual-list-holder-inner {
+        div:not(:last-of-type) {
+          border-bottom: 1px solid var(--color_line-stroke);
+        }
+      }
+
+      &-item-option {
+        font-weight: 500;
+        font-size: 14px;
+        color: var(--color_text_support);
+        padding: 4px;
+        min-height: unset;
+        text-align: center;
+
+        &-content {
+          padding: 4px 0;
+        }
+
+        &-active,
+        &-selected {
+          color: var(--color_button_main_bg);
+          background-color: var(--color_bg);
+        }
+      }
+    }
+
+    .ant-pagination-item {
+      margin: 0 8px;
+    }
+  }
+
+  .action-column {
+    .btn-link svg path {
+      fill: var(--color_button_main_bg);
+    }
+  }
+}
+
+@media (max-width: $breakpoint_mobile_max) {
+  .table {
+    .ant-pagination {
+      padding-top: 68px;
+      position: relative;
+      text-align: center;
+
+      .ant-pagination-options {
+        display: block;
+        position: absolute;
+        margin: 0;
+        top: 16px;
+        width: 100%;
+
+        &-size-changer.ant-select {
+          width: 100%;
+          text-align: center;
+
+          &:not(.ant-select-disabled):hover .ant-select-selector {
+            border-color: var(--color_button_main_bg);
+          }
+
+          .ant-select-arrow {
+            left: 50%;
+            transform: translateX(30px);
+          }
+        }
+      }
+    }
+  }
+}

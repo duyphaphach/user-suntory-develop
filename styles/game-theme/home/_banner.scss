@@ -1,0 +1,17 @@
+.theme-game .section__banner {
+  .banner {
+    h3.ant-typography {
+      font-size: 42px;
+      line-height: 50px;
+    }
+  }
+
+  @media (max-width: $breakpoint_desktop_max) {
+    .banner {
+      h3.ant-typography {
+        font-size: 26px;
+        line-height: 32px;
+      }
+    }
+  }
+}

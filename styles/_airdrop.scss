@@ -1,0 +1,63 @@
+.airdrop-page {
+  .mgb-40 {
+    margin-bottom: 40px;
+  }
+  h2.title {
+    font-weight: 600;
+    font-size: 24px;
+    line-height: 24px;
+    color: var(--color_text_title);
+  }
+  .content {
+    .no-item {
+      margin: 100px 0;
+      text-align: center;
+      img,
+      svg {
+        margin-bottom: 32px;
+      }
+      .notifi {
+        font-weight: 600;
+        font-size: 18px;
+        line-height: 24px;
+        color: var(--color_text_support);
+      }
+    }
+    .content-wrapper {
+      .ant-spin-spinning {
+        display: block;
+        margin: 0 auto;
+      }
+      .item-content {
+        .label {
+          margin-right: 5px;
+        }
+        .total-claim {
+          color: var(--color_text_content);
+          font-weight: 500;
+          margin-bottom: 10px;
+          margin-top: 5px;
+          font-size: 16px;
+          @media (max-width: $breakpoint_tablet_max) {
+            font-size: 14px;
+          }
+        }
+        .countdown-card {
+          min-width: 210px;
+        }
+        .event-ended {
+          > span {
+            padding: 10px 12px;
+            border: 2px solid var(--color_line-stroke);
+            border-radius: 8px;
+            font-weight: 600;
+            font-size: 15px;
+            line-height: 14px;
+            color: var(--color_text_content);
+            display: inline-block;
+          }
+        }
+      }
+    }
+  }
+}

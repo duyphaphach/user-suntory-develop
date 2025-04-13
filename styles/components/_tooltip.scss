@@ -1,0 +1,66 @@
+.ant-tooltip {
+  .ant-tooltip-arrow {
+    display: none;
+  }
+
+  .ant-tooltip-inner {
+    // background-color: var(--color_white);
+    // border: 1px solid $color-primary;
+    border-radius: 5px;
+    color: var(--color_white);
+  }
+
+  &.button-tooltip {
+    .ant-tooltip-arrow {
+      display: block;
+
+      &-content {
+        background-color: var(--color_modal);
+        width: 14px;
+        height: 14px;
+        transform: translateY(-9.535534px) rotate(45deg);
+      }
+    }
+    &--no-arrow {
+      .ant-tooltip-arrow {
+        display: none;
+      }
+    }
+    .ant-tooltip-inner {
+      box-shadow: 0px 0px 60px 10px rgba(31, 47, 70, 0.12);
+      border-radius: 12px;
+      background-color: var(--color_modal);
+      color: var(--color_text_title);
+      padding: 10px 12px;
+      font-size: 14px;
+      line-height: 18px;
+      font-weight: normal;
+    }
+  }
+}
+
+.ant-tooltip-white {
+  .ant-tooltip-arrow {
+    display: none;
+  }
+
+  .ant-tooltip-inner {
+    background-color: var(--color_bg);
+    border: 1px solid var(--color_line-stroke);
+    color: var(--color_text_title);
+    padding: 12px;
+  }
+}
+
+.ant-tooltip.resell-tooltip {
+  .ant-tooltip-inner {
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 18px;
+    color: var(--color_text_title);
+    background: var(--color_tooltip);
+    box-shadow: 0px 0px 60px 10px rgba(31, 47, 70, 0.12);
+    border-radius: 12px;
+    padding: 10px 12px;
+  }
+}

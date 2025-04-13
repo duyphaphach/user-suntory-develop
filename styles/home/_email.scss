@@ -1,0 +1,25 @@
+.email-subscribe {
+  .email-input {
+    margin: 24px auto;
+    max-width: 430px;
+    .ant-input {
+      border: 2px solid var(--color_line-stroke);
+      box-sizing: border-box;
+      border-radius: 44px;
+      &::-webkit-input-placeholder {
+        color: var(--color_text_support);
+      }
+    }
+    .theme-btn {
+      background-color: var(--color_button_main_bg);
+      color: var(--color_button_main_text);
+      min-width: 98px;
+      border-color: transparent;
+      min-height: 40px !important;
+      border-radius: 44px !important;
+      height: fit-content;
+      word-break: break-word;
+      white-space: pre-line;
+    }
+  }
+}

@@ -1,0 +1,132 @@
+.theme-game .discover {
+  .container > h1.ant-typography {
+    margin: 44px 0 0;
+    line-height: 36px;
+  }
+
+  .swiper {
+    &__wrapper {
+      border-bottom: none;
+    }
+
+    &-button-prev,
+    &-button-next {
+      border: none;
+      width: 20px;
+    }
+
+    &-button-prev {
+      &:after {
+        background: url('../../public/svg/arrow_forward_gray.svg') center center no-repeat;
+        transform: rotateY(180deg);
+      }
+    }
+    &-button-next {
+      &:after {
+        background: url('../../public/svg/arrow_forward_gray.svg') center center no-repeat;
+      }
+    }
+  }
+
+  &__tag {
+    border-radius: 3px;
+    padding: 8px 16px;
+    border: 1px solid var(--color_text_support);
+    font-weight: 700;
+
+    &.active {
+      color: var(--color_button_main_text);
+    }
+  }
+
+  &__select {
+    margin-top: 0;
+    display: flex;
+    justify-content: flex-start;
+    margin-bottom: 8px;
+
+    &--with-metadata {
+      flex-direction: row;
+    }
+
+    .ant-select {
+      &:not(.ant-select-customize-input) .ant-select-selector {
+        padding: 7px 33px;
+      }
+
+      .ant-select-selection-placeholder {
+        color: var(--color_text_content);
+      }
+
+      &-arrow {
+        right: 30px;
+        svg path {
+          fill: var(--color_text_content);
+        }
+      }
+    }
+  }
+
+  &__filter {
+    margin-left: 16px;
+    border-radius: 3px;
+    padding: 5px 25px;
+
+    &--count {
+      background-color: var(--color_primary);
+      color: var(--color_button_main_text);
+    }
+  }
+
+  &__form {
+    &--button {
+      > button.ant-btn {
+        border-radius: 0;
+        font-size: 16px;
+        &.ant-btn-ghost {
+          border-radius: 0;
+          margin-left: 16px;
+        }
+      }
+    }
+  }
+
+  &__btn {
+    background: linear-gradient(270deg, #141518 22.92%, rgba(20, 21, 24, 0) 100%);
+  }
+}
+
+@media screen and (max-width: $breakpoint_mobile_max) {
+  .theme-game .discover {
+    width: 100%;
+
+    .container {
+      > h1.ant-typography {
+        font-size: 26px;
+        line-height: 32px;
+        margin: 32px 0 0;
+      }
+    }
+    &__btn {
+      right: -35px;
+      bottom: auto;
+    }
+
+    &__select {
+      justify-content: space-between;
+    }
+
+    .swiper {
+      &-container {
+        width: 100%;
+      }
+    }
+
+    &__form--button {
+      width: 100%;
+      > button.ant-btn {
+        margin-top: 5px;
+      }
+    }
+  }
+}

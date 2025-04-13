@@ -1,0 +1,80 @@
+@import 'react-circular-progressbar/dist/styles.css';
+//Reset CS
+@import 'normalize';
+
+//Global
+@import 'font';
+@import 'animations';
+@import 'variables';
+@import 'mixins';
+@import 'layout';
+@import 'common';
+@import 'header';
+@import 'footer';
+@import 'component';
+
+//Components
+@import './components/filterMetadata';
+@import './components/input';
+@import './components/tabs';
+@import './components/table';
+@import './components/makeOffer';
+@import './components/buyNow';
+@import './components/cancelOffer';
+@import './components/searchPanel';
+@import './components/myAccountModal';
+@import './components/search';
+@import './components/myNFT';
+@import './components/nftPreviewMedia';
+@import './components/collapse';
+@import './components/metaDataNft';
+@import './components/modalConnectWallet';
+@import './components/confirmModal';
+@import './components/viewPlay';
+@import './components/discount';
+@import './components/select';
+
+//Home
+@import './home/common';
+@import './home/banner';
+@import './home/collection';
+@import './home/highlight';
+@import './home/category';
+@import './home/blog';
+@import './home/email';
+@import './home/imageWithText';
+@import './home/video';
+@import './home/richtext';
+@import './home/logo';
+@import './components/text.scss';
+@import './components/tooltip.scss';
+@import './components/listItem.scss';
+@import './components/viewPlay';
+
+//Pages
+//@import './profile/myAccount';
+//@import './search.scss';
+//@import './discover.scss';
+//@import './nft/nftDetail';
+//@import './nft/resellModal';
+//@import './sale-history/sale-history';
+//@import './profile/myOffer';
+//@import './about-us/about-us';
+//@import './profile/purchaseHistory';
+//@import './404/404';
+//@import './profile/myNft';
+//@import './password/password';
+//@import './maintainance/maintainance';
+//@import './collection/collectionDetail';
+//@import './activity.scss';
+//@import './airdrop.scss';
+//@import './blog.scss';
+//@import './mystery-box/boxDetail.scss';
+//@import './airdrop/airdropDetail';
+//@import './mystery-box/box';
+//@import './mystery-box/seriesContent';
+//@import './burn-redeem/burnRedeem';
+@import './lagrange';
+//@import './privacy-policy';
+@import './marketplace';
+@import './bottle.scss';

@@ -1,0 +1,30 @@
+.theme-game .my-offer {
+  .table {
+    margin-top: 44px;
+  }
+
+  .column {
+    &-name {
+      &__block {
+        .nft-image {
+          border-radius: 0;
+        }
+      }
+    }
+
+    &-status {
+      .store__status {
+        margin: auto;
+        border-width: 2px;
+        width: 100%;
+      }
+    }
+  }
+}
+.theme-game {
+  .cancel-offer__modal {
+    .ant-btn span {
+      font-family: inherit;
+    }
+  }
+}

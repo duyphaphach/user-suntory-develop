@@ -1,0 +1,67 @@
+.theme-game {
+  .airdrop-page {
+    .countdown-card {
+      &::before {
+        margin: -1px;
+      }
+      .countdown-card__text {
+        font-size: 13px;
+      }
+      .countdown__child {
+        font-size: 13px;
+      }
+    }
+    .nft-game-card {
+      .event-ended span {
+        border-color: var(--color_text_content) !important;
+      }
+    }
+  }
+  .airdrop-detail {
+    .claim-progess-airdrop {
+      border-radius: 5px;
+    }
+    .airdrop-countdown {
+      &__item {
+        border-radius: 5px;
+      }
+    }
+    .game-theme {
+      &__claim-btn {
+        .box-detail__buy--btn {
+          button {
+            &:disabled {
+              background-color: var(--color_bg_secondary);
+              border-color: var(--color_bg_secondary);
+              color: var(--color_text);
+            }
+            border-color: var(--color_primary);
+            background-color: var(--color_primary);
+            color: var(--color_primary_text);
+          }
+        }
+      }
+      &__airdrop-info-tab {
+        .ant-tabs-ink-bar,
+        .ant-tabs-ink-bar-animated {
+          background-color: var(--color_primary);
+        }
+        .ant-tabs-nav {
+          &::before {
+            border: 1px solid var(--color_line-stroke);
+          }
+        }
+        .ant-tabs-tab {
+          div {
+            color: var(--color_text_support);
+          }
+        }
+        .ant-tabs-tab-active {
+          div {
+            color: var(--color_primary) !important;
+          }
+        }
+      }
+    }
+  }
+}

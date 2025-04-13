@@ -1,0 +1,139 @@
+.activity-history {
+  min-height: calc(100vh - 450px);
+  &__filter.tabs.ant-tabs {
+    border: none;
+    margin: 24px 0;
+    .ant-tabs-nav-list {
+      border: none;
+    }
+    .ant-tabs-content {
+      border: none;
+    }
+    .ant-tabs-nav {
+      &::before {
+        display: none;
+      }
+      .ant-tabs-ink-bar.ant-tabs-ink-bar-animated {
+        display: none;
+      }
+      .ant-tabs-tab {
+        padding: 6.5px 32px;
+        font-weight: 600;
+        font-size: 16px;
+        line-height: 17px;
+        border: 2px solid var(--color_line-stroke);
+        border-radius: 60px;
+        background: var(--color_bg);
+        div {
+          color: var(--color_text_content);
+          font-weight: 500;
+        }
+        &.ant-tabs-tab-active {
+          background: var(--color_button_main_bg);
+          border: 2px solid var(--color_button_main_bg);
+          div {
+            color: var(--color_button_main_text);
+          }
+        }
+      }
+      .ant-tabs-tab + .ant-tabs-tab {
+        margin-left: 10px;
+      }
+    }
+    .ant-tabs-content-holder {
+      height: 1px;
+    }
+  }
+  // Table
+  &__event {
+    svg {
+      width: 15px;
+      height: 15px;
+      margin-top: 6px;
+    }
+    span {
+      font-weight: 500;
+      font-size: 14px;
+      line-height: 18px;
+    }
+    .sale {
+      color: $color_red_4;
+    }
+    .offer {
+      color: $color_primary;
+    }
+    .bid {
+      color: $color_orange_1;
+    }
+    .airdrop {
+      color: $color-store-button;
+    }
+    .burn-redeem {
+      color: $color_red_2;
+    }
+    flex-wrap: nowrap;
+  }
+  &__sale-date {
+    .ant-col:first-child {
+      width: 94px;
+    }
+    div a {
+      padding: 0;
+
+      svg path {
+        fill: var(--color_button_main_bg);
+      }
+    }
+  }
+  &__explore-icon {
+    width: 12px;
+    height: 12px;
+  }
+  .column {
+    &-name {
+      &__block {
+        display: flex;
+        align-items: center;
+
+        .nft-image {
+          width: 37px;
+          height: 37px;
+          object-fit: contain;
+          border-radius: 3px;
+          margin-right: 8px;
+        }
+
+        .nft-name {
+          max-width: 150px;
+          color: var(--color_text_content) !important;
+        }
+      }
+    }
+
+    &-gas {
+      &__value {
+        display: flex;
+        align-items: center;
+        gap: 4px;
+      }
+    }
+
+    &-status {
+      .store__status {
+        margin: auto;
+      }
+    }
+  }
+}
+
+@media (max-width: $breakpoint_mobile_max) {
+  .activity-history {
+    &__filter.tabs.ant-tabs {
+      .ant-tabs-nav {
+        .ant-tabs-tab {
+          padding: 6.5px 16px;
+        }
+      }
+    }
+  }
+}

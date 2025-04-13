@@ -1,0 +1,16 @@
+.theme-game {
+  .rich-text__button-link {
+    border-radius: 3px;
+    font-weight: 700;
+    font-size: 18px;
+    .text-default {
+      color: var(--color_button_main_text);
+    }
+    .text-outline {
+      color: var(--color_button_main_bg);
+    }
+  }
+  .rich-text__container .ant-btn-ghost {
+    border: 1px solid var(--color_button_main_bg);
+  }
+}
