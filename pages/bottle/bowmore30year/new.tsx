@@ -27,7 +27,7 @@ function Bottle() {
 
   return (
     <ReactLenis root>
-      <Layout {...storeInfo} canonicalPath={WEB_URL.BOTTLE}>
+      <Layout notShowHeader {...storeInfo} canonicalPath={WEB_URL.BOTTLE}>
         <div className="home-page-lagrange bottle-new">
           <SectionAnimatedBottle />
           <SectionHero />

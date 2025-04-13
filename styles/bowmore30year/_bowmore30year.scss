@@ -122,10 +122,22 @@ $c-dim-5: #424242;
 
     #section_bottle {
       position: fixed;
+      top: 0;
       width: 100lvw;
       height: 100lvh;
+
+      display: grid;
+      justify-items: center;
+      align-items: end;
+
       z-index: -1;
       opacity: 0.2;
+
+      img.animated.graphics {
+        height: 100%;
+        width: auto;
+        transition: all 0.015s linear;
+      }
     }
 
     #section_hero {

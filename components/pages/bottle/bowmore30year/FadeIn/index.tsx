@@ -14,10 +14,8 @@ const FadeIn = ({ children }: {
 
     if (!element) return;
 
-    // Calculate offset as 10% of the viewport height.
     const offset = window.innerHeight * 0.1;
 
-    // Fade in up on mount (immediate animation)
     setTimeout(() => {
       gsap.fromTo(
         element,
