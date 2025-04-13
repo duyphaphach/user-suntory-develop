@@ -34,8 +34,12 @@ export default function SectionAnimatedBottle() {
     const animTimeline = gsap.timeline({ paused: true });
 
     animTimeline
-      .from(bottle, { xPercent: 0, yPercent: 0, y: offset, scale: 1.5, rotate: 0.5 })
-      .to(bottle, { xPercent: 0, yPercent: 0, y: 0, scale: 1, rotate: 0.5 }, 0)
+      .fromTo(
+        bottle,
+        { xPercent: 0, yPercent: 0, y: offset, scale: 1.5, rotate: 0.5 },
+        { xPercent: 0, yPercent: 0, y: 0, scale: 1, rotate: 0.5 },
+        0
+      )
       .to(bottle, { xPercent: 55, yPercent: 0, y: 0, scale: 1.6, rotate: 6 }, 0.3)
       .to(bottle, { xPercent: -35, yPercent: 0, y: 0, scale: 1, rotate: 0,  }, 0.75);
 
