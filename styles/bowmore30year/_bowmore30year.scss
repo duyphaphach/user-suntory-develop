@@ -75,7 +75,7 @@
 
 $c-primary: #ca8e2f;
 $c-dim-10: #101010;
-$c-dim-8: #232323;
+$c-dim-8: #282828;
 $c-dim-5: #424242;
 
 .home-page-lagrange {
@@ -129,27 +129,32 @@ $c-dim-5: #424242;
     }
 
     #section_hero {
-      .content {
+      .container {
         @extend .grid-rows-max;
 
-        padding-top: 8lvh;
+        align-content: start;
         min-height: 100lvh;
-        justify-items: center;
+        padding-top: 8lvh;
 
-        .title {
-          @include heading(9.4);
+        .content {
+          @extend .grid-rows-max;
 
-          text-align: center;
-          color: $c-primary;
+          justify-items: center;
+
+          .title {
+            @include heading(9.4);
+
+            text-align: center;
+            color: $c-primary;
+          }
         }
       }
     }
 
     section.promotion {
-      .content {
+      .container {
         @extend .grid-rows-max;
 
-        max-width: 40%;
         min-height: 100lvh;
         align-content: center;
 
@@ -169,6 +174,9 @@ $c-dim-5: #424242;
 
     #section_promotion_1 {
       .content {
+        @extend .grid-rows-max;
+
+        max-width: 40%;
         justify-items: start;
         margin-right: auto;
       }
@@ -176,6 +184,9 @@ $c-dim-5: #424242;
 
     #section_promotion_2 {
       .content {
+        @extend .grid-rows-max;
+
+        max-width: 40%;
         justify-items: end;
         margin-left: auto;
 
