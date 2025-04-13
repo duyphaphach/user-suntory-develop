@@ -87,6 +87,7 @@ $c-dim-5: #424242;
       .title {
         @extend .font-noe-bold;
 
+        margin-bottom: 0.5em;
         text-transform: uppercase;
         color: $c-primary;
       }
@@ -94,20 +95,20 @@ $c-dim-5: #424242;
       .description {
         @extend .font-poppins-reg;
 
+        margin-bottom: 2em;
         color: $c-dim-5;
       }
 
-
       .main-btn {
         @extend .font-noe-bold;
-        @include heading(2.4);
+        @include heading(2);
 
-        line-height: 1;
+        padding: 1.2rem 2.4rem;
         outline: none;
         border: none;
+        line-height: 1;
         color: $c-primary;
         background-color: $c-dim-10;
-        padding: 1.3rem 2.4rem;
         text-transform: uppercase;
         transition: all 0.3s ease-in-out;
 
@@ -128,37 +129,60 @@ $c-dim-5: #424242;
     }
 
     #section_hero {
-      .container {
+      .content {
         @extend .grid-rows-max;
 
-        padding-top: 10lvh;
+        padding-top: 8lvh;
         min-height: 100lvh;
         justify-items: center;
-      }
 
-      .title {
-        @include heading(9.4);
+        .title {
+          @include heading(9.4);
 
-        text-align: center;
-        color: $c-primary;
+          text-align: center;
+          color: $c-primary;
+        }
       }
     }
 
     section.promotion {
-      .container {
+      .content {
         @extend .grid-rows-max;
 
+        max-width: 40%;
         min-height: 100lvh;
-        justify-items: center;
         align-content: center;
+
+        .title {
+          @include heading(4.8);
+        }
+
+        .description {
+          @include text(1.5);
+
+          padding: 1.2em 1.2em 1.2em 3em;
+          background: rgba(0, 0, 0, 0.05);
+          color: $c-dim-5;
+        }
       }
     }
 
     #section_promotion_1 {
-
+      .content {
+        justify-items: start;
+        margin-right: auto;
+      }
     }
 
     #section_promotion_2 {
+      .content {
+        justify-items: end;
+        margin-left: auto;
+
+        .title {
+          text-align: right;
+        }
+      }
     }
   }
 }
