@@ -1,50 +1,57 @@
-import { gsap } from 'gsap';
-import { ScrollTrigger } from 'gsap/ScrollTrigger';
-import React, { useRef, useEffect } from 'react';
+'use client';
+import gsap from 'gsap';
+import { useRef, useEffect } from 'react';
 
-gsap.registerPlugin(ScrollTrigger);
-
-const FadeIn = ({ children }: {
-  children: JSX.Element
-}) => {
+const FadeIn = ({ children }: { children: JSX.Element }) => {
   const childRef = useRef(null);
 
   useEffect(() => {
-    const element = childRef.current;
+    let scrollTrigger: any;
 
-    if (!element) return;
+    const init = async () => {
+      const ScrollTriggerModule = await import('gsap/dist/ScrollTrigger');
+      scrollTrigger = ScrollTriggerModule.default;
+      gsap.registerPlugin(scrollTrigger);
 
-    const offset = window.innerHeight * 0.1;
+      const element = childRef.current;
+      if (!element) return;
 
-    setTimeout(() => {
-      gsap.fromTo(
-        element,
-        { opacity: 0 },
-        {
-          opacity: 1,
-          ease: 'power1.out',
-          duration: 0.6,
-        })
-      }
-    );
+      const offset = window.innerHeight * 0.1;
 
-    // start fade out up on scroll reach top 10% of the viewport height
-    gsap.to(element, {
-      opacity: 0,
-      y: -offset,
-      ease: 'power1.in',
-      duration: 0.6,
-      scrollTrigger: {
-        trigger: element,
-        start: 'top 10%', // animation starts when the element’s top is at 10% of the viewport height
-        end: 'top -5%',   // animation ends when the element’s top is at 0% of the viewport height
-        scrub: true,
-      },
-    });
+      // Fade in when component mounts
+      setTimeout(() => {
+        gsap.fromTo(
+          element,
+          { opacity: 0 },
+          {
+            opacity: 1,
+            ease: 'power1.out',
+            duration: 0.6,
+          },
+        );
+      });
 
-    // Clean up ScrollTrigger instance on unmount
+      // Fade out on scroll
+      gsap.to(element, {
+        opacity: 0,
+        y: -offset,
+        ease: 'power1.in',
+        duration: 0.6,
+        scrollTrigger: {
+          trigger: element,
+          start: 'top 10%',
+          end: 'top -5%',
+          scrub: true,
+        },
+      });
+    };
+
+    init();
+
     return () => {
-      ScrollTrigger.getAll().forEach((trigger) => trigger.kill());
+      if (scrollTrigger) {
+        scrollTrigger.getAll().forEach((trigger: any) => trigger.kill());
+      }
     };
   }, []);
 
